@@ -4,6 +4,8 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
@@ -23,6 +25,9 @@ class MainActivity : ComponentActivity() {
         setContent {
             ZakwasekTheme {
                 val nav = rememberNavController()
+                // Tylko build debug: `adb shell am start -n es.dudek.zakwasek/.MainActivity --es route "workout/<id>"`
+                val debugRoute = remember { intent.getStringExtra("route")?.takeIf { BuildConfig.DEBUG } }
+                LaunchedEffect(debugRoute) { debugRoute?.let { nav.navigate(it) } }
                 NavHost(nav, startDestination = "home") {
                     composable("home") {
                         HomeScreen(

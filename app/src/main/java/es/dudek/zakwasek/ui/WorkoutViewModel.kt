@@ -37,14 +37,20 @@ private val LOADED_EQUIPMENT = setOf("kettlebell", "dumbbell", "barbell", "ez_ba
 class WorkoutViewModel(private val app: ZakwasekApp, val sessionId: String) : ViewModel() {
     private val repo = app.workouts
     private val dao = repo.dao
-    private val drafts = MutableStateFlow<Map<Long, List<SetDraft>>>(emptyMap())
-    private val lasts = MutableStateFlow<Map<String, LastPerformance?>>(emptyMap())
+    /** Stan lokalny (szkice serii, ostatnie wykonania, flaga załadowania) — jeden flow, bez gubienia emisji. */
+    private data class Local(
+        val drafts: Map<Long, List<SetDraft>> = emptyMap(),
+        val lasts: Map<String, LastPerformance?> = emptyMap(),
+        val loaded: Boolean = false,
+    )
+    private val local = MutableStateFlow(Local())
     val current = MutableStateFlow(0)
-    private var initialized = false
 
     val ui: StateFlow<WorkoutUi> = combine(
-        dao.sessionFlow(sessionId), dao.exercisesFlow(sessionId), dao.setsFlow(sessionId), drafts, lasts,
-    ) { session, exercises, sets, d, l ->
+        dao.sessionFlow(sessionId), dao.exercisesFlow(sessionId), dao.setsFlow(sessionId), local,
+    ) { session, exercises, sets, loc ->
+        val d = loc.drafts
+        val l = loc.lasts
         val bySe = sets.groupBy { it.sessionExerciseId }
         WorkoutUi(session, exercises.map { e ->
             val ex = app.exercises[e.exerciseId]
@@ -55,7 +61,7 @@ class WorkoutViewModel(private val app: ZakwasekApp, val sessionId: String) : Vi
                 showLoad = e.loadKg != null || draftList.any { it.load.isNotBlank() } ||
                     ex?.equipment?.any { g -> g.split('/').any { it in LOADED_EQUIPMENT } && g.split('/').none { it == "bodyweight" } } == true,
             )
-        }, loaded = initialized)
+        }, loaded = loc.loaded)
     }.stateIn(viewModelScope, SharingStarted.Eagerly, WorkoutUi())
 
     init {
@@ -63,12 +69,13 @@ class WorkoutViewModel(private val app: ZakwasekApp, val sessionId: String) : Vi
             val exercises = dao.exercises(sessionId)
             val sets = dao.sets(sessionId).groupBy { it.sessionExerciseId }
             val l = exercises.map { it.exerciseId }.distinct().associateWith { repo.lastPerformance(it) }
-            lasts.value = l
-            drafts.value = exercises.associate { e -> e.id to initialDrafts(e, l[e.exerciseId], sets[e.id].orEmpty()) }
             current.value = exercises.indexOfFirst { e -> !e.skipped && (sets[e.id]?.size ?: 0) < e.targetSets }
                 .takeIf { it >= 0 } ?: (exercises.size - 1).coerceAtLeast(0)
-            initialized = true
-            drafts.update { it.toMap() } // odśwież ui z loaded = true
+            local.value = Local(
+                drafts = exercises.associate { e -> e.id to initialDrafts(e, l[e.exerciseId], sets[e.id].orEmpty()) },
+                lasts = l,
+                loaded = true,
+            )
         }
     }
 
@@ -84,11 +91,14 @@ class WorkoutViewModel(private val app: ZakwasekApp, val sessionId: String) : Vi
         }
     }
 
-    fun updateDraft(seId: Long, index: Int, draft: SetDraft) = drafts.update { m ->
+    private fun updateDrafts(f: (Map<Long, List<SetDraft>>) -> Map<Long, List<SetDraft>>) =
+        local.update { it.copy(drafts = f(it.drafts)) }
+
+    fun updateDraft(seId: Long, index: Int, draft: SetDraft) = updateDrafts { m ->
         m + (seId to m[seId].orEmpty().toMutableList().also { if (index in it.indices) it[index] = draft })
     }
 
-    fun addSet(seId: Long) = drafts.update { m ->
+    fun addSet(seId: Long) = updateDrafts { m ->
         val list = m[seId].orEmpty()
         m + (seId to list + (list.lastOrNull() ?: SetDraft()))
     }
@@ -99,7 +109,7 @@ class WorkoutViewModel(private val app: ZakwasekApp, val sessionId: String) : Vi
         val load = d.load.replace(',', '.').toDoubleOrNull()
         repo.logSet(item.entity.id, idx + 1, d.reps.toIntOrNull(), load, d.duration.toIntOrNull())
         // Kolejne niezalogowane serie dziedziczą ciężar z właśnie zrobionej.
-        drafts.update { m ->
+        updateDrafts { m ->
             m + (item.entity.id to m[item.entity.id].orEmpty().mapIndexed { i, s -> if (i > idx) s.copy(load = d.load) else s })
         }
         // Timer przerwy

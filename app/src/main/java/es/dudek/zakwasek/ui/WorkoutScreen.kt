@@ -259,7 +259,9 @@ private fun SetsCard(item: ExerciseUi, vm: WorkoutViewModel) {
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.secondary,
                     fontWeight = FontWeight.Medium,
                 )
-            } ?: Text("Pierwszy raz — dobierz ciężar, by zostały ~3 powtórzenia w zapasie.",
+            } ?: Text(
+                if (item.showLoad) "Pierwszy raz — dobierz ciężar, by zostały ~3 powtórzenia w zapasie."
+                else "Pierwszy raz — zapisz, ile faktycznie zrobisz.",
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
 
             item.drafts.forEachIndexed { i, d ->
