@@ -1,0 +1,237 @@
+# Polskie uzupełnienie wybranych ćwiczeń z free-exercise-db (Unlicense).
+# Kolumny: id | namePl | pattern | role (main/accessory) | mode (r=powtórzenia, t=czas) | unilateral (0/1) | equipment | cue
+# equipment: lista wymaganych pozycji oddzielona przecinkami; "a/b" = wystarczy jedno z nich.
+# Słownik sprzętu: bodyweight kettlebell bands dumbbell barbell ez_bar cable machine pullup_bar dip_bars bench box
+#                  medicine_ball exercise_ball foam_roll sled cardio_machine battle_rope jump_rope
+
+## squat
+Goblet_Squat|Przysiad goblet z kettlebellem|squat|main|r|0|kettlebell/dumbbell|Trzymaj ciężar przy mostku, łokcie prowadź między kolanami. Schodź nisko z prostymi plecami, kolana podążają za palcami.
+Bodyweight_Squat|Przysiad z masą ciała|squat|main|r|0|bodyweight|Biodra w tył i w dół, ciężar na całej stopie. Kolana w linii palców, klatka wysoko.
+Squats_-_With_Bands|Przysiad z gumą|squat|main|r|0|bands|Stań na gumie, uchwyty trzymaj przy barkach. Pełny zakres ruchu, na wstaniu mocno wypychaj podłogę.
+Dumbbell_Squat|Przysiad z hantlami|squat|main|r|0|dumbbell|Hantle wzdłuż tułowia, wzrok przed siebie. Schodź kontrolowanie, nie zaokrąglaj pleców na dole.
+Plie_Dumbbell_Squat|Przysiad sumo z hantlem lub kettlebellem|squat|main|r|0|dumbbell/kettlebell|Szeroki rozstaw, palce lekko na zewnątrz. Ciężar zwisa między nogami, kolana wypychaj na boki.
+Barbell_Squat|Przysiad ze sztangą na plecach|squat|main|r|0|barbell|Sztanga na górnej części czworobocznych, łopatki ściągnięte. Napnij brzuch przed zejściem i wstawaj z bioder i kolan jednocześnie.
+Front_Barbell_Squat|Przysiad przedni ze sztangą|squat|main|r|0|barbell|Sztanga na przednich aktonach barków, łokcie wysoko. Tułów bardziej pionowo niż w przysiadzie tylnym.
+Box_Squat|Przysiad do skrzyni ze sztangą|squat|main|r|0|barbell,box|Siadaj biodrami w tył aż dotkniesz skrzyni, nie opadaj na nią. Wstawaj z zatrzymania, utrzymując napięcie.
+Leg_Press|Wypychanie nogami na suwnicy|squat|main|r|0|machine|Stopy na szerokość bioder na środku platformy. Nie odrywaj lędźwi od oparcia i nie blokuj kolan na górze.
+Hack_Squat|Przysiad na maszynie hack|squat|main|r|0|machine|Plecy przyklejone do oparcia, stopy nieco z przodu. Schodź głęboko, kolana w linii palców.
+Smith_Machine_Squat|Przysiad na suwnicy Smitha|squat|main|r|0|machine|Ustaw stopy lekko przed sztangą. Kontroluj zejście i nie odbijaj się na dole.
+Leg_Extensions|Prostowanie nóg na maszynie|squat|accessory|r|0|machine|Oś maszyny na wysokości kolana. Prostuj płynnie, na górze zatrzymaj na sekundę.
+Standing_Calf_Raises|Wspięcia na palce na maszynie|squat|accessory|r|0|machine|Pełny zakres: pięty nisko w dół, potem jak najwyżej na palce. Zatrzymaj się na górze.
+Calf_Raises_-_With_Bands|Wspięcia na palce z gumą|squat|accessory|r|0|bands|Guma pod przednią częścią stóp, uchwyty przy barkach. Wspinaj się wysoko i powoli opuszczaj.
+Standing_Dumbbell_Calf_Raise|Wspięcia na palce z obciążeniem|squat|accessory|r|0|dumbbell/kettlebell|Najlepiej z palcami na stopniu, żeby pięty mogły zejść niżej. Ruch powolny, bez bujania.
+Seated_Calf_Raise|Wspięcia na palce siedząc na maszynie|squat|accessory|r|0|machine|Wałek tuż nad kolanami. Opuszczaj pięty nisko, na górze krótka pauza.
+
+## hinge
+One-Arm_Kettlebell_Swings|Swing kettlebellem|hinge|main|r|0|kettlebell|Ruch z bioder, nie z rąk: mocny wyprost bioder wyrzuca kettlebell do wysokości klatki. Można jednorącz lub oburącz; plecy proste przez cały czas.
+Kettlebell_One-Legged_Deadlift|Martwy ciąg na jednej nodze|hinge|main|r|1|kettlebell/dumbbell|Biodra prowadź w tył, wolna noga idzie w linii z tułowiem. Miednica równo, bez rotacji.
+Kettlebell_Dead_Clean|Zarzut kettlebella z ziemi|hinge|main|r|1|kettlebell|Startuj z martwego ciągu, wyprost bioder podrzuca kettlebell do pozycji przy barku. Łokieć blisko tułowia, kettlebell obija się miękko o przedramię.
+One-Arm_Kettlebell_Clean|Zarzut kettlebella z zamachu|hinge|main|r|1|kettlebell|Swing między nogami, potem kettlebell jedzie blisko ciała do pozycji przy barku. Nie zawijaj go wokół dłoni — wsuń rękę pod uchwyt.
+One-Arm_Kettlebell_Snatch|Rwanie kettlebellem|hinge|main|r|1|kettlebell|Swing przechodzi w ruch nad głowę jednym płynnym torem. Na górze ramię zablokowane, biceps przy uchu; dopiero opanuj swing i zarzut.
+Kettlebell_Sumo_High_Pull|Wysokie przyciąganie sumo z kettlebellem|hinge|main|r|0|kettlebell|Szeroki rozstaw, wyprost bioder i przyciągnięcie do wysokości mostka. Łokcie wyżej niż dłonie.
+Stiff-Legged_Dumbbell_Deadlift|Rumuński martwy ciąg z hantlami lub kettlebellem|hinge|main|r|0|dumbbell/kettlebell|Kolana lekko ugięte, biodra wędrują w tył, ciężar blisko nóg. Schodź do momentu, gdy czujesz rozciąganie dwugłowych, plecy proste.
+Barbell_Deadlift|Martwy ciąg klasyczny|hinge|main|r|0|barbell|Sztanga nad śródstopiem, plecy napięte zanim oderwiesz ciężar. Pchaj podłogę nogami, sztanga sunie po udach.
+Romanian_Deadlift|Rumuński martwy ciąg ze sztangą|hinge|main|r|0|barbell|Startuj z góry, cofaj biodra przy lekko ugiętych kolanach. Sztanga blisko ud, wracaj ściskając pośladki.
+Sumo_Deadlift|Martwy ciąg sumo|hinge|main|r|0|barbell|Szeroki rozstaw, chwyt między nogami, kolana wypchnięte na zewnątrz. Tułów bardziej pionowo niż w klasycznym.
+Trap_Bar_Deadlift|Martwy ciąg z trap bar|hinge|main|r|0|barbell|Stań w środku sztangi, chwyt neutralny. Łagodniejszy dla pleców wariant — tułów pionowiej, pchaj nogami.
+Barbell_Hip_Thrust|Hip thrust ze sztangą|hinge|main|r|0|barbell,bench|Łopatki na krawędzi ławki, sztanga na biodrach (z podkładką). Na górze tułów równolegle do podłogi, broda lekko przy klatce.
+Barbell_Glute_Bridge|Mostek biodrowy ze sztangą|hinge|main|r|0|barbell|Leżąc na plecach, sztanga na biodrach. Unoś biodra ściskając pośladki, nie przeprostowuj lędźwi.
+Butt_Lift_Bridge|Mostek biodrowy|hinge|main|r|0|bodyweight|Stopy blisko pośladków, unieś biodra aż ciało tworzy linię od kolan do barków. Na górze ściśnij pośladki na 1–2 s.
+Single_Leg_Glute_Bridge|Mostek biodrowy na jednej nodze|hinge|main|r|1|bodyweight|Jedna noga wyprostowana w powietrzu, pchaj piętą drugiej. Miednica równo — nie opadaj na bok.
+Hip_Lift_with_Band|Mostek biodrowy z gumą|hinge|main|r|0|bands|Guma przez biodra, końce przytrzymane rękami lub stopami. Unoś biodra mocno ściskając pośladki.
+Band_Good_Morning|Skłon „dzień dobry” z gumą|hinge|main|r|0|bands|Stań na gumie, pętla za karkiem. Biodra w tył, plecy proste, wracaj wyprostem bioder.
+Pull_Through|Przeciąganie liny między nogami|hinge|main|r|0|cable|Tyłem do wyciągu dolnego, lina między nogami. Biodra cofaj, potem wypchnij je do przodu jak w swingu.
+Good_Morning|Skłon „dzień dobry” ze sztangą|hinge|main|r|0|barbell|Sztanga na plecach, kolana lekko ugięte. Pochylaj się cofając biodra, z neutralnym kręgosłupem; zacznij lekko.
+Hyperextensions_Back_Extensions|Wyprosty tułowia na ławce rzymskiej|hinge|main|r|0|machine|Krawędź ławki na wysokości bioder. Schodź z prostymi plecami i wracaj do linii prostej — bez przeprostu.
+Superman|Superman (unoszenie rąk i nóg leżąc)|hinge|accessory|r|0|bodyweight|Leżąc na brzuchu, unieś jednocześnie ręce i nogi kilka centymetrów. Wzrok w podłogę, zatrzymaj na 2 s.
+Lying_Leg_Curls|Uginanie nóg leżąc na maszynie|hinge|accessory|r|0|machine|Biodra dociśnięte do ławki. Uginaj płynnie, opuszczaj wolniej niż unosisz.
+Seated_Leg_Curl|Uginanie nóg siedząc na maszynie|hinge|accessory|r|0|machine|Oś maszyny na wysokości kolan, udo dociśnięte wałkiem. Pełny zakres, kontrolowany powrót.
+Ball_Leg_Curl|Uginanie nóg na piłce gimnastycznej|hinge|accessory|r|0|exercise_ball|Pięty na piłce, biodra w górze. Przyciągaj piłkę do pośladków bez opuszczania bioder.
+Seated_Band_Hamstring_Curl|Uginanie nóg z gumą|hinge|accessory|r|0|bands|Guma zaczepiona przed tobą na wysokości kostek. Przyciągaj piętę pod siebie, wracaj powoli.
+Platform_Hamstring_Slides|Ślizgi piętami leżąc|hinge|accessory|r|0|bodyweight|Pięty na ręczniku na śliskiej podłodze, biodra w górze. Wysuwaj nogi i przyciągaj z powrotem, nie opuszczając bioder.
+Glute_Kickback|Wykop nogą w tył w klęku podpartym|hinge|accessory|r|1|bodyweight|Z klęku podpartego wypychaj piętę w górę i w tył. Nie wyginaj lędźwi — ruch tylko w biodrze.
+One-Legged_Cable_Kickback|Wykop nogą w tył na wyciągu|hinge|accessory|r|1|cable|Mankiet na kostce, lekki pochył do przodu. Odwodź nogę w tył siłą pośladka, bez bujania tułowiem.
+Hip_Extension_with_Bands|Wyprost biodra z gumą|hinge|accessory|r|1|bands|Guma na kostce zaczepiona z przodu. Prostą nogę prowadź w tył, tułów nieruchomy.
+Reverse_Hyperextension|Odwrotne wyprosty na maszynie|hinge|accessory|r|0|machine|Tułów na ławce, nogi zwisają. Unoś nogi do linii tułowia pośladkami, bez szarpania.
+
+## lunge
+Bodyweight_Walking_Lunge|Wykroki chodzone|lunge|main|r|1|bodyweight|Długi krok, tylne kolano prawie dotyka podłogi. Tułów pionowo, przednie kolano nad stopą.
+Split_Squats|Przysiad wykroczny|lunge|main|r|1|bodyweight|Stopy w rozkroku przód–tył, opuszczaj się pionowo w dół. Ciężar głównie na przedniej nodze.
+Dumbbell_Lunges|Wykroki z obciążeniem|lunge|main|r|1|dumbbell/kettlebell|Hantle wzdłuż boków lub kettlebell przy klatce (goblet). Krok do przodu, odepchnij się przednią nogą do pozycji wyjściowej.
+Dumbbell_Rear_Lunge|Wykroki w tył z obciążeniem|lunge|main|r|1|dumbbell/kettlebell|Krok w tył jest łagodniejszy dla kolan niż w przód. Wstawaj przednią nogą, tułów stabilnie.
+Split_Squat_with_Dumbbells|Przysiad wykroczny z obciążeniem|lunge|main|r|1|dumbbell/kettlebell|Obciążenie w dłoniach lub kettlebell w pozycji goblet. Ruch w pionie, bez przenoszenia ciężaru na tylną nogę.
+Dumbbell_Step_Ups|Wejścia na podwyższenie z obciążeniem|lunge|main|r|1|dumbbell/kettlebell|Wchodź na stabilne krzesło, ławkę lub stopień siłą przedniej nogi. Nie odbijaj się tylną.
+Step-up_with_Knee_Raise|Wejście na stopień z unoszeniem kolana|lunge|main|r|1|bodyweight|Wejdź na podwyższenie i unieś drugie kolano do wysokości bioder. Schodź powoli.
+Barbell_Lunge|Wykroki ze sztangą|lunge|main|r|1|barbell|Sztanga na plecach jak w przysiadzie. Krótszy krok niż bez obciążenia, kontroluj równowagę.
+One_Leg_Barbell_Squat|Przysiad bułgarski ze sztangą|lunge|main|r|1|barbell,bench|Tylna stopa na ławce, sztanga na plecach. Schodź pionowo, przednie kolano w linii palców.
+Smith_Single-Leg_Split_Squat|Przysiad bułgarski na suwnicy Smitha|lunge|main|r|1|machine,bench|Tylna stopa na ławce za tobą. Prowadnica stabilizuje ruch — skup się na pracy przedniej nogi.
+Lunge_Pass_Through|Wykroki z przekładaniem kettlebella|lunge|main|r|1|kettlebell|W każdym wykroku przekładaj kettlebell pod przednim udem do drugiej ręki. Tułów prosto, ruch płynny.
+Kettlebell_Pistol_Squat|Pistolet z kettlebellem|lunge|main|r|1|kettlebell|Przysiad na jednej nodze, kettlebell z przodu jako przeciwwaga. Zacznij od przysiadu do krzesła na jednej nodze.
+Single-Leg_High_Box_Squat|Przysiad na jednej nodze do krzesła|lunge|main|r|1|bodyweight|Siadaj na jednej nodze na krzesło lub łóżko i wstawaj bez pomocy drugiej nogi. Im niższe siedzisko, tym trudniej.
+Monster_Walk|Chód potwora z gumą|lunge|accessory|r|0|bands|Mini band nad kolanami lub kostkami, lekki półprzysiad. Krocz na boki i ukośnie, utrzymując napięcie gumy.
+Band_Hip_Adductions|Przywodzenie nogi z gumą|lunge|accessory|r|1|bands|Guma zaczepiona z boku na wysokości kostki. Przyciągaj nogę do środka, tułów nieruchomy.
+Thigh_Abductor|Odwodzenie nóg na maszynie|lunge|accessory|r|0|machine|Rozsuwaj kolana płynnie, na zewnątrz zatrzymaj na sekundę. Wracaj powoli.
+Thigh_Adductor|Przywodzenie nóg na maszynie|lunge|accessory|r|0|machine|Ustaw zakres, w którym czujesz rozciąganie, ale nie ból. Ściskaj nogi do środka kontrolowanie.
+
+## push_horizontal
+Pushups|Pompki|push_horizontal|main|r|0|bodyweight|Ciało w jednej linii od głowy do pięt, dłonie pod barkami. Łokcie około 45° od tułowia, klatka prawie do podłogi.
+Incline_Push-Up|Pompki z rękami na podwyższeniu|push_horizontal|main|r|0|bodyweight|Dłonie na ławce, krześle lub parapecie. Im wyżej ręce, tym łatwiej — dobry wariant na start lub do wielu powtórzeń.
+Push-Ups_With_Feet_Elevated|Pompki z nogami na podwyższeniu|push_horizontal|main|r|0|bodyweight|Stopy na krześle lub łóżku, ciało sztywne. Trudniejszy wariant, większy udział górnej klatki i barków.
+Push-Up_Wide|Pompki szerokie|push_horizontal|main|r|0|bodyweight|Dłonie szerzej niż barki. Nie pozwól, by łokcie uciekały całkiem na boki.
+Push-Ups_-_Close_Triceps_Position|Pompki wąskie (diamentowe)|push_horizontal|main|r|0|bodyweight|Dłonie blisko siebie pod mostkiem, łokcie prowadzone przy tułowiu. Mocno angażuje tricepsy.
+Push_Up_to_Side_Plank|Pompka z przejściem do deski bocznej|push_horizontal|main|r|0|bodyweight|Po każdej pompce obróć się do deski bocznej z ręką w górze. Biodra wysoko, ruch kontrolowany.
+Plyo_Push-up|Pompki eksplozywne|push_horizontal|main|r|0|bodyweight|Wypchnij się tak mocno, by dłonie oderwały się od podłogi. Ląduj miękko z ugiętymi łokciami.
+Single-Arm_Push-Up|Pompka na jednej ręce|push_horizontal|main|r|1|bodyweight|Szeroki rozstaw stóp, wolna ręka za plecami. Zacznij od wersji z ręką na podwyższeniu.
+Bench_Press_-_With_Bands|Wyciskanie z gumą leżąc|push_horizontal|main|r|0|bands|Guma pod plecami, uchwyty w dłoniach. Wyciskaj przed siebie do wyprostu, łopatki ściągnięte.
+One-Arm_Kettlebell_Floor_Press|Wyciskanie kettlebella z podłogi jednorącz|push_horizontal|main|r|1|kettlebell|Leżąc, łokieć opada do podłogi i stąd wyciskasz w górę. Nadgarstek prosty, kettlebell na przedramieniu.
+Barbell_Bench_Press_-_Medium_Grip|Wyciskanie sztangi na ławce płaskiej|push_horizontal|main|r|0|barbell,bench|Łopatki ściągnięte, stopy mocno w podłodze. Sztanga dotyka dolnej części klatki, łokcie ok. 45°.
+Barbell_Incline_Bench_Press_-_Medium_Grip|Wyciskanie sztangi na skosie dodatnim|push_horizontal|main|r|0|barbell,bench|Ławka 30–45°. Sztanga schodzi do górnej części klatki, łopatki dociśnięte do ławki.
+Close-Grip_Barbell_Bench_Press|Wyciskanie sztangi wąskim chwytem|push_horizontal|main|r|0|barbell,bench|Chwyt na szerokość barków, łokcie blisko tułowia. Sztanga do dolnej części mostka.
+Dumbbell_Bench_Press|Wyciskanie hantli na ławce płaskiej|push_horizontal|main|r|0|dumbbell,bench|Hantle schodzą do boków klatki, łokcie lekko pod kątem. Na górze nie zderzaj hantli.
+Incline_Dumbbell_Press|Wyciskanie hantli na skosie dodatnim|push_horizontal|main|r|0|dumbbell,bench|Ławka 30–45°, łopatki ściągnięte. Kontroluj opuszczanie, wyciskaj nad barki.
+One_Arm_Dumbbell_Bench_Press|Wyciskanie hantla jednorącz na ławce|push_horizontal|main|r|1|dumbbell,bench|Napnij brzuch, żeby nie obracać się w stronę ciężaru. Dobry wariant przy asymetrii sił.
+Machine_Bench_Press|Wyciskanie na maszynie siedząc|push_horizontal|main|r|0|machine|Uchwyty na wysokości środka klatki. Plecy przy oparciu, wyciskaj bez blokowania łokci.
+Leverage_Incline_Chest_Press|Wyciskanie skośne na maszynie|push_horizontal|main|r|0|machine|Ustaw siedzisko tak, by uchwyty były na wysokości górnej klatki. Płynny ruch, pełny zakres.
+Standing_Cable_Chest_Press|Wyciskanie na wyciągu stojąc|push_horizontal|main|r|0|cable|Tyłem do wyciągu, krok w wykroku dla stabilności. Wypychaj uchwyty przed siebie, tułów nie odchyla się.
+Dips_-_Chest_Version|Pompki na poręczach|push_horizontal|main|r|0|dip_bars|Lekki pochył do przodu, schodź do kąta ok. 90° w łokciach. Barki nisko, z dala od uszu.
+Dip_Machine|Pompki na poręczach na maszynie|push_horizontal|main|r|0|machine|Wspomaganie lub obciążenie dobierz tak, by zrobić pełny zakres. Barki nisko, łokcie w tył.
+Bench_Dips|Pompki w podporze tyłem|push_horizontal|accessory|r|0|bodyweight|Dłonie na krawędzi krzesła lub ławki, plecy blisko niej. Schodź tylko do kąta 90° w łokciach — głębiej obciąża barki.
+Cross_Over_-_With_Bands|Rozpiętki z gumą|push_horizontal|accessory|r|0|bands|Guma zaczepiona za tobą na wysokości barków. Ramiona lekko ugięte, łącz dłonie przed klatką.
+Dumbbell_Flyes|Rozpiętki z hantlami na ławce|push_horizontal|accessory|r|0|dumbbell,bench|Łokcie lekko ugięte i stałe. Opuszczaj do linii barków, nie niżej.
+Butterfly|Rozpiętki na maszynie|push_horizontal|accessory|r|0|machine|Uchwyty na wysokości klatki. Łącz ramiona przed sobą, wracaj powoli do rozciągnięcia.
+Cable_Crossover|Krzyżowanie linek wyciągu|push_horizontal|accessory|r|0|cable|Lekki pochył, łokcie stale lekko ugięte. Prowadź dłonie łukiem w dół do środka.
+Triceps_Pushdown_-_Rope_Attachment|Prostowanie ramion na wyciągu z liną|push_horizontal|accessory|r|0|cable|Łokcie przyklejone do boków. Na dole rozciągnij linę na boki i zatrzymaj.
+Band_Skull_Crusher|Prostowanie ramion leżąc z gumą|push_horizontal|accessory|r|0|bands|Guma zaczepiona za głową, łokcie skierowane w sufit. Ruch tylko w łokciach.
+EZ-Bar_Skullcrusher|Wyciskanie francuskie sztangą łamaną|push_horizontal|accessory|r|0|ez_bar,bench|Łokcie nieruchome, sztanga schodzi do czoła lub za głowę. Kontroluj, nie spiesz się.
+Tricep_Dumbbell_Kickback|Prostowanie ramienia w opadzie z hantlem|push_horizontal|accessory|r|1|dumbbell|Ramię równolegle do tułowia, rusza się tylko przedramię. Na końcu pełny wyprost i krótka pauza.
+
+## push_vertical
+One-Arm_Kettlebell_Military_Press_To_The_Side|Wyciskanie kettlebella nad głowę jednorącz|push_vertical|main|r|1|kettlebell|Z pozycji przy barku wyciskaj w górę, na końcu biceps przy uchu. Napnij pośladki i brzuch — bez wyginania lędźwi.
+One-Arm_Kettlebell_Push_Press|Wyciskanie z podbiciem kettlebellem|push_vertical|main|r|1|kettlebell|Krótkie ugięcie kolan i dynamiczny wyprost pomagają wypchnąć ciężar nad głowę. Opuszczaj kontrolowanie do barku.
+Kettlebell_Arnold_Press|Wyciskanie Arnolda kettlebellem|push_vertical|main|r|1|kettlebell|Startuj z dłonią skierowaną do siebie, w trakcie wyciskania obracaj ją na zewnątrz. Ruch płynny, bez bujania.
+One-Arm_Kettlebell_Jerk|Podrzut kettlebella jednorącz|push_vertical|main|r|1|kettlebell|Podbicie z nóg, potem szybkie wejście pod ciężar w drugim ugięciu kolan. Wymaga dobrej techniki — zacznij od wyciskania z podbiciem.
+Shoulder_Press_-_With_Bands|Wyciskanie nad głowę z gumą|push_vertical|main|r|0|bands|Stań na gumie, uchwyty przy barkach. Wyciskaj pionowo w górę, żebra w dół.
+Handstand_Push-Ups|Pompki w staniu na rękach przy ścianie|push_vertical|main|r|0|bodyweight|Stopy na ścianie, głowa schodzi w trójkąt między dłonie. Łatwiejsza wersja: pompki w pozycji „pike” z biodrami w górze.
+Standing_Military_Press|Wyciskanie żołnierskie stojąc|push_vertical|main|r|0|barbell|Sztanga z górnej części klatki nad głowę, głowa lekko cofa się i wraca pod sztangę. Pośladki i brzuch napięte.
+Dumbbell_Shoulder_Press|Wyciskanie hantli nad głowę siedząc|push_vertical|main|r|0|dumbbell,bench|Oparcie prawie pionowe, hantle startują przy barkach. Wyciskaj do wyprostu, nie zderzaj na górze.
+Standing_Dumbbell_Press|Wyciskanie hantli nad głowę stojąc|push_vertical|main|r|0|dumbbell|Stopy na szerokość bioder, brzuch napięty. Wyciskaj bez odchylania się w tył.
+Arnold_Dumbbell_Press|Wyciskanie Arnolda hantlami|push_vertical|main|r|0|dumbbell,bench|Dłonie zaczynają skierowane do ciebie i obracają się w trakcie ruchu. Opuszczaj spokojnie.
+Machine_Shoulder_Military_Press|Wyciskanie nad głowę na maszynie|push_vertical|main|r|0|machine|Uchwyty na wysokości barków. Plecy przy oparciu, wyciskaj bez blokowania łokci.
+Single-Arm_Linear_Jammer|Wyciskanie landmine jednorącz|push_vertical|main|r|1|barbell|Koniec sztangi zaczepiony w rogu lub landmine, wyciskaj ukośnie w górę. Łagodny dla barków wariant wyciskania nad głowę.
+Side_Lateral_Raise|Unoszenie hantli bokiem|push_vertical|accessory|r|0|dumbbell|Ramiona lekko ugięte, unoś do wysokości barków. Prowadź łokciami, nie dłońmi.
+Lateral_Raise_-_With_Bands|Unoszenie ramion bokiem z gumą|push_vertical|accessory|r|0|bands|Stań na gumie, unoś ramiona bokiem do linii barków. Wracaj powoli, nie puszczaj napięcia.
+Standing_Low-Pulley_Deltoid_Raise|Unoszenie ramienia bokiem na wyciągu|push_vertical|accessory|r|1|cable|Bokiem do wyciągu dolnego, linka przed ciałem. Unoś do linii barku, bez bujania.
+Dumbbell_Scaption|Unoszenie hantli w płaszczyźnie łopatki|push_vertical|accessory|r|0|dumbbell|Ramiona unoszone w literę Y, ok. 30° przed linią boczną. Kciuki w górę, łagodne dla barków.
+Triceps_Overhead_Extension_with_Rope|Prostowanie ramion nad głową na wyciągu|push_vertical|accessory|r|0|cable|Tyłem do wyciągu, lina za głową. Prostuj ramiona w przód i w górę, łokcie stabilnie.
+Standing_Dumbbell_Triceps_Extension|Prostowanie ramion nad głową z hantlem|push_vertical|accessory|r|0|dumbbell|Hantel trzymany oburącz za głową. Łokcie blisko głowy, nie rozchylaj ich.
+Speed_Band_Overhead_Triceps|Prostowanie ramion nad głową z gumą|push_vertical|accessory|r|0|bands|Guma zaczepiona nisko za tobą, dłonie za głową. Prostuj ramiona nad głowę, łokcie w miejscu.
+
+## pull_horizontal
+One-Arm_Kettlebell_Row|Wiosłowanie kettlebellem jednorącz|pull_horizontal|main|r|1|kettlebell/dumbbell|Oprzyj wolną rękę na kolanie lub krześle, plecy równolegle do podłogi. Ciągnij łokciem w stronę biodra, nie skręcaj tułowia.
+Bent_Over_Two-Dumbbell_Row|Wiosłowanie hantlami w opadzie|pull_horizontal|main|r|0|dumbbell|Tułów pochylony ok. 45°, plecy proste. Przyciągaj hantle do bioder, ściągaj łopatki.
+Dumbbell_Incline_Row|Wiosłowanie hantlami leżąc na skosie|pull_horizontal|main|r|0|dumbbell,bench|Brzuchem na ławce skośnej — plecy odciążone. Ciągnij łokcie w tył i zatrzymaj na górze.
+Bent_Over_Barbell_Row|Wiosłowanie sztangą w opadzie|pull_horizontal|main|r|0|barbell|Tułów pochylony, sztanga przyciągana do dolnej części brzucha. Bez szarpania tułowiem.
+T-Bar_Row_with_Handle|Wiosłowanie T-bar|pull_horizontal|main|r|0|barbell|Koniec sztangi w rogu, uchwyt V pod gryfem. Plecy proste, przyciągaj do brzucha.
+Seated_Cable_Rows|Wiosłowanie siedząc na wyciągu|pull_horizontal|main|r|0|cable|Tułów pionowo, nie odchylaj się w tył. Przyciągaj uchwyt do brzucha, łopatki razem.
+Seated_One-arm_Cable_Pulley_Rows|Wiosłowanie jednorącz na wyciągu dolnym|pull_horizontal|main|r|1|cable|Ciągnij łokieć w tył przy tułowiu, lekka rotacja dopuszczalna na końcu. Wracaj do pełnego rozciągnięcia.
+Leverage_Iso_Row|Wiosłowanie na maszynie|pull_horizontal|main|r|0|machine|Klatka przy podparciu, ciągnij uchwyty łokciami. Na końcu ściśnij łopatki.
+Leverage_High_Row|Wiosłowanie górne na maszynie|pull_horizontal|main|r|0|machine|Ciągnij uchwyty w dół i w tył do wysokości klatki. Klatka wysoko, barki nisko.
+Lying_T-Bar_Row|Wiosłowanie T-bar leżąc na maszynie|pull_horizontal|main|r|0|machine|Klatka na podparciu odciąża lędźwia. Ciągnij do pełnego skurczu łopatek.
+Inverted_Row|Wiosłowanie australijskie|pull_horizontal|main|r|0|barbell|Pod sztangą w stojaku lub na suwnicy Smitha, ciało proste jak w desce. Przyciągaj klatkę do drążka; im bardziej poziomo, tym trudniej.
+Back_Flyes_-_With_Bands|Odwrotne rozpiętki z gumą|pull_horizontal|main|r|0|bands|Guma zaczepiona przed tobą lub trzymana w dłoniach. Rozciągaj ramiona na boki, ściągając łopatki.
+Band_Pull_Apart|Rozciąganie gumy przed sobą|pull_horizontal|accessory|r|0|bands|Ramiona proste przed klatką, rozciągaj gumę do dotknięcia klatki. Łopatki razem, barki nisko.
+Face_Pull|Przyciąganie liny do twarzy|pull_horizontal|accessory|r|0|cable|Wyciąg na wysokości twarzy, ciągnij linę do oczu rozchylając dłonie. Łokcie wysoko — świetne dla zdrowia barków.
+Reverse_Flyes|Odwrotne rozpiętki z hantlami w opadzie|pull_horizontal|accessory|r|0|dumbbell|Pochylony tułów, ramiona lekko ugięte. Unoś hantle bokiem siłą tylnych aktonów barków.
+Reverse_Machine_Flyes|Odwrotne rozpiętki na maszynie|pull_horizontal|accessory|r|0|machine|Klatka przy oparciu, rozciągaj ramiona w tył. Ruch kontrolowany, bez szarpania.
+External_Rotation_with_Band|Rotacja zewnętrzna ramienia z gumą|pull_horizontal|accessory|r|1|bands|Łokieć przy boku zgięty pod kątem 90°, obracaj przedramię na zewnątrz. Mały ciężar, czysty ruch.
+External_Rotation_with_Cable|Rotacja zewnętrzna ramienia na wyciągu|pull_horizontal|accessory|r|1|cable|Linka na wysokości łokcia, łokieć przyklejony do boku. Obracaj przedramię na zewnątrz powoli.
+
+## pull_vertical
+Pullups|Podciąganie nachwytem|pull_vertical|main|r|0|pullup_bar|Startuj z pełnego zwisu, ściągnij łopatki i ciągnij klatkę do drążka. Bez bujania nogami.
+Chin-Up|Podciąganie podchwytem|pull_vertical|main|r|0|pullup_bar|Dłonie skierowane do siebie, na szerokość barków. Broda nad drążek, opuszczaj się do pełnego zwisu.
+Band_Assisted_Pull-Up|Podciąganie z asystą gumy|pull_vertical|main|r|0|pullup_bar,bands|Guma zaczepiona o drążek pod kolanem lub stopą. Grubsza guma = większa pomoc.
+Weighted_Pull_Ups|Podciąganie z obciążeniem|pull_vertical|main|r|0|pullup_bar|Obciążenie na pasie lub hantel między stopami. Tylko gdy robisz czysto 10+ podciągnięć.
+Scapular_Pull-Up|Podciąganie łopatkowe|pull_vertical|accessory|r|0|pullup_bar|W zwisie na prostych rękach ściągaj łopatki w dół, unosząc ciało o kilka centymetrów. Uczy aktywnego zwisu.
+Wide-Grip_Lat_Pulldown|Ściąganie drążka szerokim chwytem|pull_vertical|main|r|0|cable|Drążek do górnej części klatki, lekki odchył. Myśl o ciągnięciu łokciami w dół.
+Close-Grip_Front_Lat_Pulldown|Ściąganie drążka wąskim chwytem|pull_vertical|main|r|0|cable|Chwyt węższy niż barki. Klatka wysoko, drążek do mostka.
+Underhand_Cable_Pulldowns|Ściąganie drążka podchwytem|pull_vertical|main|r|0|cable|Podchwyt na szerokość barków, mocniej angażuje biceps. Pełny zakres w górę.
+V-Bar_Pulldown|Ściąganie uchwytu V|pull_vertical|main|r|0|cable|Uchwyt neutralny, przyciągaj do mostka. Łokcie blisko tułowia.
+One_Arm_Lat_Pulldown|Ściąganie jednorącz na wyciągu|pull_vertical|main|r|1|cable|Ciągnij łokieć w dół do boku. Dobry na wyrównanie stron.
+Straight-Arm_Pulldown|Ściąganie drążka prostymi ramionami|pull_vertical|accessory|r|0|cable|Ramiona prawie proste, prowadź drążek łukiem do ud. Napinasz najszerszy grzbietu, nie triceps.
+Bent-Arm_Dumbbell_Pullover|Przenoszenie ciężaru za głowę (pullover)|pull_vertical|accessory|r|0|dumbbell/kettlebell|Leżąc na ławce lub podłodze, ciężar oburącz nad klatką. Opuszczaj za głowę z lekko ugiętymi łokciami i wracaj siłą pleców.
+Dumbbell_Bicep_Curl|Uginanie ramion z hantlami|pull_vertical|accessory|r|0|dumbbell|Łokcie przy bokach, unoś bez bujania tułowiem. Opuszczaj wolno.
+Hammer_Curls|Uginanie ramion chwytem młotkowym|pull_vertical|accessory|r|0|dumbbell|Kciuki w górę przez cały ruch. Angażuje też przedramiona.
+Barbell_Curl|Uginanie ramion ze sztangą|pull_vertical|accessory|r|0|barbell|Chwyt na szerokość barków, łokcie nieruchomo. Bez odchylania się w tył.
+EZ-Bar_Curl|Uginanie ramion sztangą łamaną|pull_vertical|accessory|r|0|ez_bar|Łamany gryf odciąża nadgarstki. Pełny zakres, kontrolowane opuszczanie.
+Standing_Biceps_Cable_Curl|Uginanie ramion na wyciągu dolnym|pull_vertical|accessory|r|0|cable|Stałe napięcie przez cały zakres. Łokcie przy bokach.
+Cable_Hammer_Curls_-_Rope_Attachment|Uginanie młotkowe na wyciągu z liną|pull_vertical|accessory|r|0|cable|Lina w chwycie neutralnym, uginaj do barków. Bez pomagania sobie tułowiem.
+Incline_Dumbbell_Curl|Uginanie ramion na ławce skośnej|pull_vertical|accessory|r|0|dumbbell,bench|Ramiona zwisają za tułowiem — biceps mocno rozciągnięty. Mniejszy ciężar niż zwykle.
+Machine_Preacher_Curls|Uginanie ramion na modlitewniku|pull_vertical|accessory|r|0|machine|Tył ramion na podparciu. Nie prostuj gwałtownie na dole.
+
+## core
+Plank|Deska|core|main|t|0|bodyweight|Przedramiona pod barkami, ciało w linii prostej. Napnij pośladki i brzuch, nie zapadaj się w lędźwiach.
+Side_Bridge|Deska boczna|core|main|t|1|bodyweight|Łokieć pod barkiem, biodra wysoko. Łatwiej: z ugiętymi kolanami.
+Dead_Bug|Martwy robak|core|main|r|0|bodyweight|Leżąc na plecach, lędźwia dociśnięte do podłogi. Opuszczaj na zmianę przeciwną rękę i nogę, nie tracąc kontaktu pleców z podłogą.
+Pallof_Press|Pallof press|core|main|r|1|cable/bands|Bokiem do wyciągu lub zaczepionej gumy, wypychaj uchwyt przed klatkę. Nie pozwól się obrócić — to ćwiczenie antyrotacyjne.
+Barbell_Ab_Rollout_-_On_Knees|Rollout ze sztangą z kolan|core|main|r|0|barbell|Z klęku toczysz sztangę do przodu, plecy nie wyginają się. Wracaj siłą brzucha, nie bioder.
+Exercise_Ball_Pull-In|Przyciąganie kolan na piłce|core|main|r|0|exercise_ball|Podpór przodem, golenie na piłce. Przyciągaj kolana do klatki, biodra nie opadają.
+Hanging_Leg_Raise|Unoszenie nóg w zwisie|core|main|r|0|pullup_bar|W zwisie unoś nogi bez bujania, podwijając miednicę. Łatwiej: z ugiętymi kolanami.
+Knee_Hip_Raise_On_Parallel_Bars|Unoszenie kolan na poręczach|core|main|r|0|dip_bars|W podporze na poręczach lub przedramionach unoś kolana do klatki. Plecy przy oparciu, bez bujania.
+Standing_Cable_Wood_Chop|Drwal na wyciągu|core|main|r|1|cable|Ruch po skosie z góry na dół, rotacja z tułowia i bioder. Ramiona prawie proste.
+Kettlebell_Turkish_Get-Up_Lunge_style|Tureckie wstawanie z kettlebellem|core|main|r|1|kettlebell|Wzrok cały czas na kettlebell, ramię zablokowane nad głową. Przechodź etapami, powoli; zacznij bez ciężaru lub z butem na pięści.
+Kettlebell_Windmill|Wiatrak z kettlebellem|core|main|r|1|kettlebell|Kettlebell nad głową, biodro wypchnięte w bok, schodź wolną ręką wzdłuż nogi. Ramię z ciężarem pionowo.
+Reverse_Crunch|Odwrotne spięcia brzucha|core|accessory|r|0|bodyweight|Leżąc, przyciągaj kolana do klatki i podwijaj miednicę. Ruch z brzucha, nie z rozpędu.
+Crunches|Spięcia brzucha|core|accessory|r|0|bodyweight|Unoś tylko łopatki, lędźwia zostają na podłodze. Nie ciągnij głowy rękami.
+Russian_Twist|Rosyjski skręt|core|accessory|r|0|bodyweight|Siad z odchylonym tułowiem, skręcaj tułów na boki. Można z kettlebellem; plecy proste.
+Cable_Crunch|Spięcia brzucha na wyciągu klęcząc|core|accessory|r|0|cable|Lina przy głowie, zwijaj tułów w dół siłą brzucha. Biodra nieruchomo.
+Kettlebell_Figure_8|Ósemki z kettlebellem|core|accessory|r|0|kettlebell|W pozycji półprzysiadu przekładaj kettlebell ósemką między nogami. Plecy proste, rytm płynny.
+Flutter_Kicks|Nożyce|core|accessory|t|0|bodyweight|Leżąc, nogi tuż nad podłogą, szybkie naprzemienne ruchy. Lędźwia dociśnięte.
+Leg_Pull-In|Przyciąganie kolan leżąc|core|accessory|r|0|bodyweight|Leżąc na plecach z dłońmi pod pośladkami, przyciągaj kolana do klatki i prostuj nogi nad podłogą.
+Air_Bike|Rowerek|core|accessory|r|0|bodyweight|Łokieć do przeciwnego kolana, druga noga prosta. Wolno i dokładnie zamiast szybko.
+Dumbbell_Side_Bend|Skłony boczne z obciążeniem|core|accessory|r|1|dumbbell/kettlebell|Ciężar w jednej ręce, skłon w bok i powrót. Ruch w płaszczyźnie czołowej, bez pochylania do przodu.
+Ab_Crunch_Machine|Spięcia brzucha na maszynie|core|accessory|r|0|machine|Zwijaj tułów siłą brzucha, nie rąk. Wracaj powoli.
+
+## carry
+Farmers_Walk|Spacer farmera|carry|main|t|0|dumbbell/kettlebell|Ciężar w dłoniach, wyprostowana sylwetka, krótkie szybkie kroki. Z jednym kettlebellem to spacer walizkowy — nie przechylaj się i zmieniaj rękę.
+
+## conditioning
+Mountain_Climbers|Wspinaczka górska|conditioning|main|t|0|bodyweight|W podporze przodem przyciągaj kolana na zmianę do klatki. Biodra nisko, tempo równe.
+Star_Jump|Wyskok gwiazda|conditioning|main|r|0|bodyweight|Z półprzysiadu wyskok z rozłożeniem rąk i nóg. Ląduj miękko na ugiętych nogach.
+Freehand_Jump_Squat|Przysiad z wyskokiem|conditioning|main|r|0|bodyweight|Przysiad i dynamiczny wyskok. Ląduj cicho, od razu płynnie przechodząc w kolejny przysiad.
+Fast_Skipping|Skip A w miejscu|conditioning|main|t|0|bodyweight|Szybkie, wysokie unoszenie kolan, praca ramion. Ląduj na przedniej części stopy.
+Knee_Tuck_Jump|Wyskok z przyciąganiem kolan|conditioning|main|r|0|bodyweight|Wyskok w górę, kolana do klatki. Ląduj miękko — wymagające dla kolan, pomiń przy dolegliwościach.
+Split_Jump|Wykroki z przeskokiem|conditioning|main|r|0|bodyweight|Z wykroku wyskocz i zmień nogi w powietrzu. Ląduj kontrolowanie, tylne kolano nie uderza o podłogę.
+Lateral_Bound|Skoki łyżwiarza|conditioning|main|r|0|bodyweight|Skacz w bok z jednej nogi na drugą, lądując stabilnie. Druga noga za stopą wspierającą.
+Standing_Long_Jump|Skok w dal z miejsca|conditioning|main|r|0|bodyweight|Zamach rąk i wyskok obunóż do przodu. Ląduj w półprzysiadzie, zatrzymaj się przed kolejnym.
+Kettlebell_Thruster|Przysiad z wyciśnięciem kettlebella|conditioning|main|r|0|kettlebell|Kettlebell przy klatce, przysiad i z wstawania od razu wyciśnięcie nad głowę. Jeden płynny ruch.
+Rope_Jumping|Skakanka|conditioning|main|t|0|jump_rope|Niskie, rytmiczne podskoki na przedniej części stopy. Kręć nadgarstkami, nie całymi ramionami.
+Overhead_Slam|Rzut piłką lekarską o podłogę|conditioning|main|r|0|medicine_ball|Piłka nad głową, rzuć ją z całej siły przed stopy. Złap po odbiciu z prostymi plecami.
+Battling_Ropes|Liny bojowe|conditioning|main|t|0|battle_rope|Półprzysiad, naprzemienne fale linami. Ruch z barków i tułowia, rytm stały.
+Sled_Push|Pchanie sań|conditioning|main|t|0|sled|Ręce na uchwytach, tułów pochylony, mocne krótkie kroki. Pchaj całym ciałem.
+Front_Box_Jump|Wskok na skrzynię|conditioning|main|r|0|box|Wskakuj obunóż, ląduj miękko w półprzysiadzie. Schodź krokiem, nie zeskakuj.
+Rowing_Stationary|Ergometr wioślarski|conditioning|main|t|0|cardio_machine|Kolejność: nogi, tułów, ręce — i odwrotnie w powrocie. Siła głównie z nóg.
+Bicycling_Stationary|Rower stacjonarny|conditioning|main|t|0|cardio_machine|Siodełko na wysokości, przy której noga na dole jest prawie prosta. Interwały lub równe tempo.
+Elliptical_Trainer|Orbitrek|conditioning|main|t|0|cardio_machine|Wyprostowana sylwetka, pracuj rękami i nogami. Łagodny dla stawów.
+Stairmaster|Stepper schodowy|conditioning|main|t|0|cardio_machine|Nie opieraj się ciężko na poręczach. Pełna stopa na stopniu.
+Running_Treadmill|Bieg na bieżni|conditioning|main|t|0|cardio_machine|Krótki krok, lądowanie pod biodrem. Lekkie nachylenie 1% imituje bieg na zewnątrz.
+
+## mobility
+Worlds_Greatest_Stretch|Wykrok z rotacją („najlepsze rozciąganie świata”)|mobility|main|r|1|bodyweight|Głęboki wykrok, łokieć do stopy, potem rotacja z ręką w górę. Spokojny oddech w każdej pozycji.
+Cat_Stretch|Koci grzbiet|mobility|main|r|0|bodyweight|W klęku podpartym na przemian zaokrąglaj i wyginaj plecy. Ruch płynny w rytmie oddechu.
+Childs_Pose|Pozycja dziecka|mobility|main|t|0|bodyweight|Siad na piętach, tułów na udach, ręce wyciągnięte do przodu. Rozluźnij plecy i oddychaj głęboko.
+Inchworm|Gąsienica|mobility|main|r|0|bodyweight|Ze skłonu przejdź rękami do podporu przodem i wróć. Kolana możliwie proste.
+Kneeling_Hip_Flexor|Rozciąganie zginaczy bioder w klęku|mobility|main|t|1|bodyweight|Klęk jednonóż, napnij pośladek tylnej nogi i przesuń biodra do przodu. Nie wyginaj lędźwi.
+90_90_Hamstring|Rozciąganie dwugłowych leżąc 90/90|mobility|main|t|1|bodyweight|Leżąc, udo pionowo trzymane rękami, prostuj kolano do odczucia rozciągania. Bez bólu.
+Groiners|Wykrok z łokciem do stopy|mobility|main|r|1|bodyweight|Z podporu przodem przenieś stopę obok dłoni, opuść biodra. Na zmianę strony, płynnie.
+Arm_Circles|Krążenia ramion|mobility|main|r|0|bodyweight|Zaczynaj od małych kół i stopniowo je powiększaj. W obie strony.
+Standing_Hip_Circles|Krążenia bioder|mobility|main|r|0|bodyweight|Ręce na biodrach, rysuj biodrami duże koła. W obie strony.
+Calf_Stretch_Hands_Against_Wall|Rozciąganie łydek przy ścianie|mobility|main|t|1|bodyweight|Dłonie na ścianie, tylna noga prosta, pięta na podłodze. Przenieś ciężar do przodu.
+Chest_And_Front_Of_Shoulder_Stretch|Rozciąganie klatki i przodu barku|mobility|main|t|1|bodyweight|Przedramię na framudze, obróć tułów w przeciwną stronę. Delikatnie, bez bólu w barku.
+Runners_Stretch|Rozciąganie biegacza|mobility|main|t|1|bodyweight|Z wykroku przenieś biodra w tył i wyprostuj przednią nogę. Palce przedniej stopy do góry.
+Hug_Knees_To_Chest|Przyciąganie kolan do klatki leżąc|mobility|main|t|0|bodyweight|Leżąc na plecach, obejmij kolana i przyciągnij do klatki. Rozluźnij lędźwia.
+On_Your_Side_Quad_Stretch|Rozciąganie czworogłowego leżąc bokiem|mobility|main|t|1|bodyweight|Leżąc bokiem, przyciągnij piętę do pośladka. Kolana razem, biodro lekko do przodu.
+Piriformis-SMR|Rolowanie pośladka|mobility|main|t|1|foam_roll|Usiądź na wałku, kostka na przeciwnym kolanie. Tocz się powoli, zatrzymuj na wrażliwych miejscach.
+Quadriceps-SMR|Rolowanie przodu uda|mobility|main|t|0|foam_roll|Podpór na przedramionach, wałek pod udami. Roluj od biodra do nad kolano.
+Latissimus_Dorsi-SMR|Rolowanie najszerszego grzbietu|mobility|main|t|1|foam_roll|Leżąc bokiem, wałek pod pachą. Roluj krótko w dół wzdłuż boku.
+Hamstring-SMR|Rolowanie tyłu uda|mobility|main|t|0|foam_roll|Wałek pod udami, dłonie za sobą. Roluj od pośladka do kolana.
+Iliotibial_Tract-SMR|Rolowanie boku uda|mobility|main|t|1|foam_roll|Leżąc bokiem na wałku, toczyj się od biodra do kolana. Może być intensywne — kontroluj nacisk drugą nogą.

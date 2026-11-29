@@ -1,0 +1,4433 @@
+{
+ "schemaVersion": 1,
+ "source": "free-exercise-db (Unlicense), github.com/yuhonas/free-exercise-db",
+ "exercises": [
+  {
+   "id": "Goblet_Squat",
+   "namePl": "Przysiad goblet z kettlebellem",
+   "nameEn": "Goblet Squat",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "kettlebell/dumbbell"
+   ],
+   "cue": "Trzymaj ciężar przy mostku, łokcie prowadź między kolanami. Schodź nisko z prostymi plecami, kolana podążają za palcami.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Goblet_Squat/0.webp",
+    "img/Goblet_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Bodyweight_Squat",
+   "namePl": "Przysiad z masą ciała",
+   "nameEn": "Bodyweight Squat",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Biodra w tył i w dół, ciężar na całej stopie. Kolana w linii palców, klatka wysoko.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Bodyweight_Squat/0.webp",
+    "img/Bodyweight_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Squats_-_With_Bands",
+   "namePl": "Przysiad z gumą",
+   "nameEn": "Squats - With Bands",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Stań na gumie, uchwyty trzymaj przy barkach. Pełny zakres ruchu, na wstaniu mocno wypychaj podłogę.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Squats_-_With_Bands/0.webp",
+    "img/Squats_-_With_Bands/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Squat",
+   "namePl": "Przysiad z hantlami",
+   "nameEn": "Dumbbell Squat",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell"
+   ],
+   "cue": "Hantle wzdłuż tułowia, wzrok przed siebie. Schodź kontrolowanie, nie zaokrąglaj pleców na dole.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Dumbbell_Squat/0.webp",
+    "img/Dumbbell_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Plie_Dumbbell_Squat",
+   "namePl": "Przysiad sumo z hantlem lub kettlebellem",
+   "nameEn": "Plie Dumbbell Squat",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell/kettlebell"
+   ],
+   "cue": "Szeroki rozstaw, palce lekko na zewnątrz. Ciężar zwisa między nogami, kolana wypychaj na boki.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Plie_Dumbbell_Squat/0.webp",
+    "img/Plie_Dumbbell_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Barbell_Squat",
+   "namePl": "Przysiad ze sztangą na plecach",
+   "nameEn": "Barbell Squat",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Sztanga na górnej części czworobocznych, łopatki ściągnięte. Napnij brzuch przed zejściem i wstawaj z bioder i kolan jednocześnie.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Barbell_Squat/0.webp",
+    "img/Barbell_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Front_Barbell_Squat",
+   "namePl": "Przysiad przedni ze sztangą",
+   "nameEn": "Front Barbell Squat",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Sztanga na przednich aktonach barków, łokcie wysoko. Tułów bardziej pionowo niż w przysiadzie tylnym.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "expert",
+   "images": [
+    "img/Front_Barbell_Squat/0.webp",
+    "img/Front_Barbell_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Box_Squat",
+   "namePl": "Przysiad do skrzyni ze sztangą",
+   "nameEn": "Box Squat",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell",
+    "box"
+   ],
+   "cue": "Siadaj biodrami w tył aż dotkniesz skrzyni, nie opadaj na nią. Wstawaj z zatrzymania, utrzymując napięcie.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Box_Squat/0.webp",
+    "img/Box_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Leg_Press",
+   "namePl": "Wypychanie nogami na suwnicy",
+   "nameEn": "Leg Press",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Stopy na szerokość bioder na środku platformy. Nie odrywaj lędźwi od oparcia i nie blokuj kolan na górze.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Leg_Press/0.webp",
+    "img/Leg_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Hack_Squat",
+   "namePl": "Przysiad na maszynie hack",
+   "nameEn": "Hack Squat",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Plecy przyklejone do oparcia, stopy nieco z przodu. Schodź głęboko, kolana w linii palców.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Hack_Squat/0.webp",
+    "img/Hack_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Smith_Machine_Squat",
+   "namePl": "Przysiad na suwnicy Smitha",
+   "nameEn": "Smith Machine Squat",
+   "pattern": "squat",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Ustaw stopy lekko przed sztangą. Kontroluj zejście i nie odbijaj się na dole.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Smith_Machine_Squat/0.webp",
+    "img/Smith_Machine_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Leg_Extensions",
+   "namePl": "Prostowanie nóg na maszynie",
+   "nameEn": "Leg Extensions",
+   "pattern": "squat",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Oś maszyny na wysokości kolana. Prostuj płynnie, na górze zatrzymaj na sekundę.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Leg_Extensions/0.webp",
+    "img/Leg_Extensions/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Calf_Raises",
+   "namePl": "Wspięcia na palce na maszynie",
+   "nameEn": "Standing Calf Raises",
+   "pattern": "squat",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Pełny zakres: pięty nisko w dół, potem jak najwyżej na palce. Zatrzymaj się na górze.",
+   "primaryMuscles": [
+    "calves"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Standing_Calf_Raises/0.webp",
+    "img/Standing_Calf_Raises/1.webp"
+   ]
+  },
+  {
+   "id": "Calf_Raises_-_With_Bands",
+   "namePl": "Wspięcia na palce z gumą",
+   "nameEn": "Calf Raises - With Bands",
+   "pattern": "squat",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Guma pod przednią częścią stóp, uchwyty przy barkach. Wspinaj się wysoko i powoli opuszczaj.",
+   "primaryMuscles": [
+    "calves"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Calf_Raises_-_With_Bands/0.webp",
+    "img/Calf_Raises_-_With_Bands/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Dumbbell_Calf_Raise",
+   "namePl": "Wspięcia na palce z obciążeniem",
+   "nameEn": "Standing Dumbbell Calf Raise",
+   "pattern": "squat",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell/kettlebell"
+   ],
+   "cue": "Najlepiej z palcami na stopniu, żeby pięty mogły zejść niżej. Ruch powolny, bez bujania.",
+   "primaryMuscles": [
+    "calves"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Standing_Dumbbell_Calf_Raise/0.webp",
+    "img/Standing_Dumbbell_Calf_Raise/1.webp"
+   ]
+  },
+  {
+   "id": "Seated_Calf_Raise",
+   "namePl": "Wspięcia na palce siedząc na maszynie",
+   "nameEn": "Seated Calf Raise",
+   "pattern": "squat",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Wałek tuż nad kolanami. Opuszczaj pięty nisko, na górze krótka pauza.",
+   "primaryMuscles": [
+    "calves"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Seated_Calf_Raise/0.webp",
+    "img/Seated_Calf_Raise/1.webp"
+   ]
+  },
+  {
+   "id": "One-Arm_Kettlebell_Swings",
+   "namePl": "Swing kettlebellem",
+   "nameEn": "One-Arm Kettlebell Swings",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Ruch z bioder, nie z rąk: mocny wyprost bioder wyrzuca kettlebell do wysokości klatki. Można jednorącz lub oburącz; plecy proste przez cały czas.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/One-Arm_Kettlebell_Swings/0.webp",
+    "img/One-Arm_Kettlebell_Swings/1.webp"
+   ]
+  },
+  {
+   "id": "Kettlebell_One-Legged_Deadlift",
+   "namePl": "Martwy ciąg na jednej nodze",
+   "nameEn": "Kettlebell One-Legged Deadlift",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell/dumbbell"
+   ],
+   "cue": "Biodra prowadź w tył, wolna noga idzie w linii z tułowiem. Miednica równo, bez rotacji.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Kettlebell_One-Legged_Deadlift/0.webp",
+    "img/Kettlebell_One-Legged_Deadlift/1.webp"
+   ]
+  },
+  {
+   "id": "Kettlebell_Dead_Clean",
+   "namePl": "Zarzut kettlebella z ziemi",
+   "nameEn": "Kettlebell Dead Clean",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Startuj z martwego ciągu, wyprost bioder podrzuca kettlebell do pozycji przy barku. Łokieć blisko tułowia, kettlebell obija się miękko o przedramię.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Kettlebell_Dead_Clean/0.webp",
+    "img/Kettlebell_Dead_Clean/1.webp"
+   ]
+  },
+  {
+   "id": "One-Arm_Kettlebell_Clean",
+   "namePl": "Zarzut kettlebella z zamachu",
+   "nameEn": "One-Arm Kettlebell Clean",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Swing między nogami, potem kettlebell jedzie blisko ciała do pozycji przy barku. Nie zawijaj go wokół dłoni — wsuń rękę pod uchwyt.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/One-Arm_Kettlebell_Clean/0.webp",
+    "img/One-Arm_Kettlebell_Clean/1.webp"
+   ]
+  },
+  {
+   "id": "One-Arm_Kettlebell_Snatch",
+   "namePl": "Rwanie kettlebellem",
+   "nameEn": "One-Arm Kettlebell Snatch",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Swing przechodzi w ruch nad głowę jednym płynnym torem. Na górze ramię zablokowane, biceps przy uchu; dopiero opanuj swing i zarzut.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "expert",
+   "images": [
+    "img/One-Arm_Kettlebell_Snatch/0.webp",
+    "img/One-Arm_Kettlebell_Snatch/1.webp"
+   ]
+  },
+  {
+   "id": "Kettlebell_Sumo_High_Pull",
+   "namePl": "Wysokie przyciąganie sumo z kettlebellem",
+   "nameEn": "Kettlebell Sumo High Pull",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Szeroki rozstaw, wyprost bioder i przyciągnięcie do wysokości mostka. Łokcie wyżej niż dłonie.",
+   "primaryMuscles": [
+    "traps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Kettlebell_Sumo_High_Pull/0.webp",
+    "img/Kettlebell_Sumo_High_Pull/1.webp"
+   ]
+  },
+  {
+   "id": "Stiff-Legged_Dumbbell_Deadlift",
+   "namePl": "Rumuński martwy ciąg z hantlami lub kettlebellem",
+   "nameEn": "Stiff-Legged Dumbbell Deadlift",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell/kettlebell"
+   ],
+   "cue": "Kolana lekko ugięte, biodra wędrują w tył, ciężar blisko nóg. Schodź do momentu, gdy czujesz rozciąganie dwugłowych, plecy proste.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Stiff-Legged_Dumbbell_Deadlift/0.webp",
+    "img/Stiff-Legged_Dumbbell_Deadlift/1.webp"
+   ]
+  },
+  {
+   "id": "Barbell_Deadlift",
+   "namePl": "Martwy ciąg klasyczny",
+   "nameEn": "Barbell Deadlift",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Sztanga nad śródstopiem, plecy napięte zanim oderwiesz ciężar. Pchaj podłogę nogami, sztanga sunie po udach.",
+   "primaryMuscles": [
+    "lower back"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Barbell_Deadlift/0.webp",
+    "img/Barbell_Deadlift/1.webp"
+   ]
+  },
+  {
+   "id": "Romanian_Deadlift",
+   "namePl": "Rumuński martwy ciąg ze sztangą",
+   "nameEn": "Romanian Deadlift",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Startuj z góry, cofaj biodra przy lekko ugiętych kolanach. Sztanga blisko ud, wracaj ściskając pośladki.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Romanian_Deadlift/0.webp",
+    "img/Romanian_Deadlift/1.webp"
+   ]
+  },
+  {
+   "id": "Sumo_Deadlift",
+   "namePl": "Martwy ciąg sumo",
+   "nameEn": "Sumo Deadlift",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Szeroki rozstaw, chwyt między nogami, kolana wypchnięte na zewnątrz. Tułów bardziej pionowo niż w klasycznym.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Sumo_Deadlift/0.webp",
+    "img/Sumo_Deadlift/1.webp"
+   ]
+  },
+  {
+   "id": "Trap_Bar_Deadlift",
+   "namePl": "Martwy ciąg z trap bar",
+   "nameEn": "Trap Bar Deadlift",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Stań w środku sztangi, chwyt neutralny. Łagodniejszy dla pleców wariant — tułów pionowiej, pchaj nogami.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Trap_Bar_Deadlift/0.webp",
+    "img/Trap_Bar_Deadlift/1.webp"
+   ]
+  },
+  {
+   "id": "Barbell_Hip_Thrust",
+   "namePl": "Hip thrust ze sztangą",
+   "nameEn": "Barbell Hip Thrust",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "cue": "Łopatki na krawędzi ławki, sztanga na biodrach (z podkładką). Na górze tułów równolegle do podłogi, broda lekko przy klatce.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Barbell_Hip_Thrust/0.webp",
+    "img/Barbell_Hip_Thrust/1.webp"
+   ]
+  },
+  {
+   "id": "Barbell_Glute_Bridge",
+   "namePl": "Mostek biodrowy ze sztangą",
+   "nameEn": "Barbell Glute Bridge",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Leżąc na plecach, sztanga na biodrach. Unoś biodra ściskając pośladki, nie przeprostowuj lędźwi.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Barbell_Glute_Bridge/0.webp",
+    "img/Barbell_Glute_Bridge/1.webp"
+   ]
+  },
+  {
+   "id": "Butt_Lift_Bridge",
+   "namePl": "Mostek biodrowy",
+   "nameEn": "Butt Lift (Bridge)",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Stopy blisko pośladków, unieś biodra aż ciało tworzy linię od kolan do barków. Na górze ściśnij pośladki na 1–2 s.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Butt_Lift_Bridge/0.webp",
+    "img/Butt_Lift_Bridge/1.webp"
+   ]
+  },
+  {
+   "id": "Single_Leg_Glute_Bridge",
+   "namePl": "Mostek biodrowy na jednej nodze",
+   "nameEn": "Single Leg Glute Bridge",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Jedna noga wyprostowana w powietrzu, pchaj piętą drugiej. Miednica równo — nie opadaj na bok.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Single_Leg_Glute_Bridge/0.webp",
+    "img/Single_Leg_Glute_Bridge/1.webp"
+   ]
+  },
+  {
+   "id": "Hip_Lift_with_Band",
+   "namePl": "Mostek biodrowy z gumą",
+   "nameEn": "Hip Lift with Band",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Guma przez biodra, końce przytrzymane rękami lub stopami. Unoś biodra mocno ściskając pośladki.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Hip_Lift_with_Band/0.webp",
+    "img/Hip_Lift_with_Band/1.webp"
+   ]
+  },
+  {
+   "id": "Band_Good_Morning",
+   "namePl": "Skłon „dzień dobry” z gumą",
+   "nameEn": "Band Good Morning",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Stań na gumie, pętla za karkiem. Biodra w tył, plecy proste, wracaj wyprostem bioder.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Band_Good_Morning/0.webp",
+    "img/Band_Good_Morning/1.webp"
+   ]
+  },
+  {
+   "id": "Pull_Through",
+   "namePl": "Przeciąganie liny między nogami",
+   "nameEn": "Pull Through",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Tyłem do wyciągu dolnego, lina między nogami. Biodra cofaj, potem wypchnij je do przodu jak w swingu.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Pull_Through/0.webp",
+    "img/Pull_Through/1.webp"
+   ]
+  },
+  {
+   "id": "Good_Morning",
+   "namePl": "Skłon „dzień dobry” ze sztangą",
+   "nameEn": "Good Morning",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Sztanga na plecach, kolana lekko ugięte. Pochylaj się cofając biodra, z neutralnym kręgosłupem; zacznij lekko.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Good_Morning/0.webp",
+    "img/Good_Morning/1.webp"
+   ]
+  },
+  {
+   "id": "Hyperextensions_Back_Extensions",
+   "namePl": "Wyprosty tułowia na ławce rzymskiej",
+   "nameEn": "Hyperextensions (Back Extensions)",
+   "pattern": "hinge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Krawędź ławki na wysokości bioder. Schodź z prostymi plecami i wracaj do linii prostej — bez przeprostu.",
+   "primaryMuscles": [
+    "lower back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Hyperextensions_Back_Extensions/0.webp",
+    "img/Hyperextensions_Back_Extensions/1.webp"
+   ]
+  },
+  {
+   "id": "Superman",
+   "namePl": "Superman (unoszenie rąk i nóg leżąc)",
+   "nameEn": "Superman",
+   "pattern": "hinge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Leżąc na brzuchu, unieś jednocześnie ręce i nogi kilka centymetrów. Wzrok w podłogę, zatrzymaj na 2 s.",
+   "primaryMuscles": [
+    "lower back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Superman/0.webp",
+    "img/Superman/1.webp"
+   ]
+  },
+  {
+   "id": "Lying_Leg_Curls",
+   "namePl": "Uginanie nóg leżąc na maszynie",
+   "nameEn": "Lying Leg Curls",
+   "pattern": "hinge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Biodra dociśnięte do ławki. Uginaj płynnie, opuszczaj wolniej niż unosisz.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Lying_Leg_Curls/0.webp",
+    "img/Lying_Leg_Curls/1.webp"
+   ]
+  },
+  {
+   "id": "Seated_Leg_Curl",
+   "namePl": "Uginanie nóg siedząc na maszynie",
+   "nameEn": "Seated Leg Curl",
+   "pattern": "hinge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Oś maszyny na wysokości kolan, udo dociśnięte wałkiem. Pełny zakres, kontrolowany powrót.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Seated_Leg_Curl/0.webp",
+    "img/Seated_Leg_Curl/1.webp"
+   ]
+  },
+  {
+   "id": "Ball_Leg_Curl",
+   "namePl": "Uginanie nóg na piłce gimnastycznej",
+   "nameEn": "Ball Leg Curl",
+   "pattern": "hinge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "exercise_ball"
+   ],
+   "cue": "Pięty na piłce, biodra w górze. Przyciągaj piłkę do pośladków bez opuszczania bioder.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Ball_Leg_Curl/0.webp",
+    "img/Ball_Leg_Curl/1.webp"
+   ]
+  },
+  {
+   "id": "Seated_Band_Hamstring_Curl",
+   "namePl": "Uginanie nóg z gumą",
+   "nameEn": "Seated Band Hamstring Curl",
+   "pattern": "hinge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Guma zaczepiona przed tobą na wysokości kostek. Przyciągaj piętę pod siebie, wracaj powoli.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Seated_Band_Hamstring_Curl/0.webp",
+    "img/Seated_Band_Hamstring_Curl/1.webp"
+   ]
+  },
+  {
+   "id": "Platform_Hamstring_Slides",
+   "namePl": "Ślizgi piętami leżąc",
+   "nameEn": "Platform Hamstring Slides",
+   "pattern": "hinge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Pięty na ręczniku na śliskiej podłodze, biodra w górze. Wysuwaj nogi i przyciągaj z powrotem, nie opuszczając bioder.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Platform_Hamstring_Slides/0.webp",
+    "img/Platform_Hamstring_Slides/1.webp"
+   ]
+  },
+  {
+   "id": "Glute_Kickback",
+   "namePl": "Wykop nogą w tył w klęku podpartym",
+   "nameEn": "Glute Kickback",
+   "pattern": "hinge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Z klęku podpartego wypychaj piętę w górę i w tył. Nie wyginaj lędźwi — ruch tylko w biodrze.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Glute_Kickback/0.webp",
+    "img/Glute_Kickback/1.webp"
+   ]
+  },
+  {
+   "id": "One-Legged_Cable_Kickback",
+   "namePl": "Wykop nogą w tył na wyciągu",
+   "nameEn": "One-Legged Cable Kickback",
+   "pattern": "hinge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Mankiet na kostce, lekki pochył do przodu. Odwodź nogę w tył siłą pośladka, bez bujania tułowiem.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/One-Legged_Cable_Kickback/0.webp",
+    "img/One-Legged_Cable_Kickback/1.webp"
+   ]
+  },
+  {
+   "id": "Hip_Extension_with_Bands",
+   "namePl": "Wyprost biodra z gumą",
+   "nameEn": "Hip Extension with Bands",
+   "pattern": "hinge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Guma na kostce zaczepiona z przodu. Prostą nogę prowadź w tył, tułów nieruchomy.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Hip_Extension_with_Bands/0.webp",
+    "img/Hip_Extension_with_Bands/1.webp"
+   ]
+  },
+  {
+   "id": "Reverse_Hyperextension",
+   "namePl": "Odwrotne wyprosty na maszynie",
+   "nameEn": "Reverse Hyperextension",
+   "pattern": "hinge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Tułów na ławce, nogi zwisają. Unoś nogi do linii tułowia pośladkami, bez szarpania.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Reverse_Hyperextension/0.webp",
+    "img/Reverse_Hyperextension/1.webp"
+   ]
+  },
+  {
+   "id": "Bodyweight_Walking_Lunge",
+   "namePl": "Wykroki chodzone",
+   "nameEn": "Bodyweight Walking Lunge",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Długi krok, tylne kolano prawie dotyka podłogi. Tułów pionowo, przednie kolano nad stopą.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Bodyweight_Walking_Lunge/0.webp",
+    "img/Bodyweight_Walking_Lunge/1.webp"
+   ]
+  },
+  {
+   "id": "Split_Squats",
+   "namePl": "Przysiad wykroczny",
+   "nameEn": "Split Squats",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Stopy w rozkroku przód–tył, opuszczaj się pionowo w dół. Ciężar głównie na przedniej nodze.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Split_Squats/0.webp",
+    "img/Split_Squats/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Lunges",
+   "namePl": "Wykroki z obciążeniem",
+   "nameEn": "Dumbbell Lunges",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "dumbbell/kettlebell"
+   ],
+   "cue": "Hantle wzdłuż boków lub kettlebell przy klatce (goblet). Krok do przodu, odepchnij się przednią nogą do pozycji wyjściowej.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Dumbbell_Lunges/0.webp",
+    "img/Dumbbell_Lunges/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Rear_Lunge",
+   "namePl": "Wykroki w tył z obciążeniem",
+   "nameEn": "Dumbbell Rear Lunge",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "dumbbell/kettlebell"
+   ],
+   "cue": "Krok w tył jest łagodniejszy dla kolan niż w przód. Wstawaj przednią nogą, tułów stabilnie.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Dumbbell_Rear_Lunge/0.webp",
+    "img/Dumbbell_Rear_Lunge/1.webp"
+   ]
+  },
+  {
+   "id": "Split_Squat_with_Dumbbells",
+   "namePl": "Przysiad wykroczny z obciążeniem",
+   "nameEn": "Split Squat with Dumbbells",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "dumbbell/kettlebell"
+   ],
+   "cue": "Obciążenie w dłoniach lub kettlebell w pozycji goblet. Ruch w pionie, bez przenoszenia ciężaru na tylną nogę.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Split_Squat_with_Dumbbells/0.webp",
+    "img/Split_Squat_with_Dumbbells/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Step_Ups",
+   "namePl": "Wejścia na podwyższenie z obciążeniem",
+   "nameEn": "Dumbbell Step Ups",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "dumbbell/kettlebell"
+   ],
+   "cue": "Wchodź na stabilne krzesło, ławkę lub stopień siłą przedniej nogi. Nie odbijaj się tylną.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Dumbbell_Step_Ups/0.webp",
+    "img/Dumbbell_Step_Ups/1.webp"
+   ]
+  },
+  {
+   "id": "Step-up_with_Knee_Raise",
+   "namePl": "Wejście na stopień z unoszeniem kolana",
+   "nameEn": "Step-up with Knee Raise",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Wejdź na podwyższenie i unieś drugie kolano do wysokości bioder. Schodź powoli.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Step-up_with_Knee_Raise/0.webp",
+    "img/Step-up_with_Knee_Raise/1.webp"
+   ]
+  },
+  {
+   "id": "Barbell_Lunge",
+   "namePl": "Wykroki ze sztangą",
+   "nameEn": "Barbell Lunge",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Sztanga na plecach jak w przysiadzie. Krótszy krok niż bez obciążenia, kontroluj równowagę.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Barbell_Lunge/0.webp",
+    "img/Barbell_Lunge/1.webp"
+   ]
+  },
+  {
+   "id": "One_Leg_Barbell_Squat",
+   "namePl": "Przysiad bułgarski ze sztangą",
+   "nameEn": "One Leg Barbell Squat",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "cue": "Tylna stopa na ławce, sztanga na plecach. Schodź pionowo, przednie kolano w linii palców.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "expert",
+   "images": [
+    "img/One_Leg_Barbell_Squat/0.webp",
+    "img/One_Leg_Barbell_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Smith_Single-Leg_Split_Squat",
+   "namePl": "Przysiad bułgarski na suwnicy Smitha",
+   "nameEn": "Smith Single-Leg Split Squat",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "machine",
+    "bench"
+   ],
+   "cue": "Tylna stopa na ławce za tobą. Prowadnica stabilizuje ruch — skup się na pracy przedniej nogi.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Smith_Single-Leg_Split_Squat/0.webp",
+    "img/Smith_Single-Leg_Split_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Lunge_Pass_Through",
+   "namePl": "Wykroki z przekładaniem kettlebella",
+   "nameEn": "Lunge Pass Through",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "W każdym wykroku przekładaj kettlebell pod przednim udem do drugiej ręki. Tułów prosto, ruch płynny.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Lunge_Pass_Through/0.webp",
+    "img/Lunge_Pass_Through/1.webp"
+   ]
+  },
+  {
+   "id": "Kettlebell_Pistol_Squat",
+   "namePl": "Pistolet z kettlebellem",
+   "nameEn": "Kettlebell Pistol Squat",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Przysiad na jednej nodze, kettlebell z przodu jako przeciwwaga. Zacznij od przysiadu do krzesła na jednej nodze.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "expert",
+   "images": [
+    "img/Kettlebell_Pistol_Squat/0.webp",
+    "img/Kettlebell_Pistol_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Single-Leg_High_Box_Squat",
+   "namePl": "Przysiad na jednej nodze do krzesła",
+   "nameEn": "Single-Leg High Box Squat",
+   "pattern": "lunge",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Siadaj na jednej nodze na krzesło lub łóżko i wstawaj bez pomocy drugiej nogi. Im niższe siedzisko, tym trudniej.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Single-Leg_High_Box_Squat/0.webp",
+    "img/Single-Leg_High_Box_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Monster_Walk",
+   "namePl": "Chód potwora z gumą",
+   "nameEn": "Monster Walk",
+   "pattern": "lunge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Mini band nad kolanami lub kostkami, lekki półprzysiad. Krocz na boki i ukośnie, utrzymując napięcie gumy.",
+   "primaryMuscles": [
+    "abductors"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Monster_Walk/0.webp",
+    "img/Monster_Walk/1.webp"
+   ]
+  },
+  {
+   "id": "Band_Hip_Adductions",
+   "namePl": "Przywodzenie nogi z gumą",
+   "nameEn": "Band Hip Adductions",
+   "pattern": "lunge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Guma zaczepiona z boku na wysokości kostki. Przyciągaj nogę do środka, tułów nieruchomy.",
+   "primaryMuscles": [
+    "adductors"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Band_Hip_Adductions/0.webp",
+    "img/Band_Hip_Adductions/1.webp"
+   ]
+  },
+  {
+   "id": "Thigh_Abductor",
+   "namePl": "Odwodzenie nóg na maszynie",
+   "nameEn": "Thigh Abductor",
+   "pattern": "lunge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Rozsuwaj kolana płynnie, na zewnątrz zatrzymaj na sekundę. Wracaj powoli.",
+   "primaryMuscles": [
+    "abductors"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Thigh_Abductor/0.webp",
+    "img/Thigh_Abductor/1.webp"
+   ]
+  },
+  {
+   "id": "Thigh_Adductor",
+   "namePl": "Przywodzenie nóg na maszynie",
+   "nameEn": "Thigh Adductor",
+   "pattern": "lunge",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Ustaw zakres, w którym czujesz rozciąganie, ale nie ból. Ściskaj nogi do środka kontrolowanie.",
+   "primaryMuscles": [
+    "adductors"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Thigh_Adductor/0.webp",
+    "img/Thigh_Adductor/1.webp"
+   ]
+  },
+  {
+   "id": "Pushups",
+   "namePl": "Pompki",
+   "nameEn": "Pushups",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Ciało w jednej linii od głowy do pięt, dłonie pod barkami. Łokcie około 45° od tułowia, klatka prawie do podłogi.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Pushups/0.webp",
+    "img/Pushups/1.webp"
+   ]
+  },
+  {
+   "id": "Incline_Push-Up",
+   "namePl": "Pompki z rękami na podwyższeniu",
+   "nameEn": "Incline Push-Up",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Dłonie na ławce, krześle lub parapecie. Im wyżej ręce, tym łatwiej — dobry wariant na start lub do wielu powtórzeń.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Incline_Push-Up/0.webp",
+    "img/Incline_Push-Up/1.webp"
+   ]
+  },
+  {
+   "id": "Push-Ups_With_Feet_Elevated",
+   "namePl": "Pompki z nogami na podwyższeniu",
+   "nameEn": "Push-Ups With Feet Elevated",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Stopy na krześle lub łóżku, ciało sztywne. Trudniejszy wariant, większy udział górnej klatki i barków.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Push-Ups_With_Feet_Elevated/0.webp",
+    "img/Push-Ups_With_Feet_Elevated/1.webp"
+   ]
+  },
+  {
+   "id": "Push-Up_Wide",
+   "namePl": "Pompki szerokie",
+   "nameEn": "Push-Up Wide",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Dłonie szerzej niż barki. Nie pozwól, by łokcie uciekały całkiem na boki.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Push-Up_Wide/0.webp",
+    "img/Push-Up_Wide/1.webp"
+   ]
+  },
+  {
+   "id": "Push-Ups_-_Close_Triceps_Position",
+   "namePl": "Pompki wąskie (diamentowe)",
+   "nameEn": "Push-Ups - Close Triceps Position",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Dłonie blisko siebie pod mostkiem, łokcie prowadzone przy tułowiu. Mocno angażuje tricepsy.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Push-Ups_-_Close_Triceps_Position/0.webp",
+    "img/Push-Ups_-_Close_Triceps_Position/1.webp"
+   ]
+  },
+  {
+   "id": "Push_Up_to_Side_Plank",
+   "namePl": "Pompka z przejściem do deski bocznej",
+   "nameEn": "Push Up to Side Plank",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Po każdej pompce obróć się do deski bocznej z ręką w górze. Biodra wysoko, ruch kontrolowany.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Push_Up_to_Side_Plank/0.webp",
+    "img/Push_Up_to_Side_Plank/1.webp"
+   ]
+  },
+  {
+   "id": "Plyo_Push-up",
+   "namePl": "Pompki eksplozywne",
+   "nameEn": "Plyo Push-up",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Wypchnij się tak mocno, by dłonie oderwały się od podłogi. Ląduj miękko z ugiętymi łokciami.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Plyo_Push-up/0.webp",
+    "img/Plyo_Push-up/1.webp"
+   ]
+  },
+  {
+   "id": "Single-Arm_Push-Up",
+   "namePl": "Pompka na jednej ręce",
+   "nameEn": "Single-Arm Push-Up",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Szeroki rozstaw stóp, wolna ręka za plecami. Zacznij od wersji z ręką na podwyższeniu.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Single-Arm_Push-Up/0.webp",
+    "img/Single-Arm_Push-Up/1.webp"
+   ]
+  },
+  {
+   "id": "Bench_Press_-_With_Bands",
+   "namePl": "Wyciskanie z gumą leżąc",
+   "nameEn": "Bench Press - With Bands",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Guma pod plecami, uchwyty w dłoniach. Wyciskaj przed siebie do wyprostu, łopatki ściągnięte.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Bench_Press_-_With_Bands/0.webp",
+    "img/Bench_Press_-_With_Bands/1.webp"
+   ]
+  },
+  {
+   "id": "One-Arm_Kettlebell_Floor_Press",
+   "namePl": "Wyciskanie kettlebella z podłogi jednorącz",
+   "nameEn": "One-Arm Kettlebell Floor Press",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Leżąc, łokieć opada do podłogi i stąd wyciskasz w górę. Nadgarstek prosty, kettlebell na przedramieniu.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/One-Arm_Kettlebell_Floor_Press/0.webp",
+    "img/One-Arm_Kettlebell_Floor_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Barbell_Bench_Press_-_Medium_Grip",
+   "namePl": "Wyciskanie sztangi na ławce płaskiej",
+   "nameEn": "Barbell Bench Press - Medium Grip",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "cue": "Łopatki ściągnięte, stopy mocno w podłodze. Sztanga dotyka dolnej części klatki, łokcie ok. 45°.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Barbell_Bench_Press_-_Medium_Grip/0.webp",
+    "img/Barbell_Bench_Press_-_Medium_Grip/1.webp"
+   ]
+  },
+  {
+   "id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+   "namePl": "Wyciskanie sztangi na skosie dodatnim",
+   "nameEn": "Barbell Incline Bench Press - Medium Grip",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "cue": "Ławka 30–45°. Sztanga schodzi do górnej części klatki, łopatki dociśnięte do ławki.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Barbell_Incline_Bench_Press_-_Medium_Grip/0.webp",
+    "img/Barbell_Incline_Bench_Press_-_Medium_Grip/1.webp"
+   ]
+  },
+  {
+   "id": "Close-Grip_Barbell_Bench_Press",
+   "namePl": "Wyciskanie sztangi wąskim chwytem",
+   "nameEn": "Close-Grip Barbell Bench Press",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "cue": "Chwyt na szerokość barków, łokcie blisko tułowia. Sztanga do dolnej części mostka.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Close-Grip_Barbell_Bench_Press/0.webp",
+    "img/Close-Grip_Barbell_Bench_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Bench_Press",
+   "namePl": "Wyciskanie hantli na ławce płaskiej",
+   "nameEn": "Dumbbell Bench Press",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "cue": "Hantle schodzą do boków klatki, łokcie lekko pod kątem. Na górze nie zderzaj hantli.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Dumbbell_Bench_Press/0.webp",
+    "img/Dumbbell_Bench_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Incline_Dumbbell_Press",
+   "namePl": "Wyciskanie hantli na skosie dodatnim",
+   "nameEn": "Incline Dumbbell Press",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "cue": "Ławka 30–45°, łopatki ściągnięte. Kontroluj opuszczanie, wyciskaj nad barki.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Incline_Dumbbell_Press/0.webp",
+    "img/Incline_Dumbbell_Press/1.webp"
+   ]
+  },
+  {
+   "id": "One_Arm_Dumbbell_Bench_Press",
+   "namePl": "Wyciskanie hantla jednorącz na ławce",
+   "nameEn": "One Arm Dumbbell Bench Press",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "cue": "Napnij brzuch, żeby nie obracać się w stronę ciężaru. Dobry wariant przy asymetrii sił.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/One_Arm_Dumbbell_Bench_Press/0.webp",
+    "img/One_Arm_Dumbbell_Bench_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Machine_Bench_Press",
+   "namePl": "Wyciskanie na maszynie siedząc",
+   "nameEn": "Machine Bench Press",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Uchwyty na wysokości środka klatki. Plecy przy oparciu, wyciskaj bez blokowania łokci.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Machine_Bench_Press/0.webp",
+    "img/Machine_Bench_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Leverage_Incline_Chest_Press",
+   "namePl": "Wyciskanie skośne na maszynie",
+   "nameEn": "Leverage Incline Chest Press",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Ustaw siedzisko tak, by uchwyty były na wysokości górnej klatki. Płynny ruch, pełny zakres.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Leverage_Incline_Chest_Press/0.webp",
+    "img/Leverage_Incline_Chest_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Cable_Chest_Press",
+   "namePl": "Wyciskanie na wyciągu stojąc",
+   "nameEn": "Standing Cable Chest Press",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Tyłem do wyciągu, krok w wykroku dla stabilności. Wypychaj uchwyty przed siebie, tułów nie odchyla się.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Standing_Cable_Chest_Press/0.webp",
+    "img/Standing_Cable_Chest_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Dips_-_Chest_Version",
+   "namePl": "Pompki na poręczach",
+   "nameEn": "Dips - Chest Version",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dip_bars"
+   ],
+   "cue": "Lekki pochył do przodu, schodź do kąta ok. 90° w łokciach. Barki nisko, z dala od uszu.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Dips_-_Chest_Version/0.webp",
+    "img/Dips_-_Chest_Version/1.webp"
+   ]
+  },
+  {
+   "id": "Dip_Machine",
+   "namePl": "Pompki na poręczach na maszynie",
+   "nameEn": "Dip Machine",
+   "pattern": "push_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Wspomaganie lub obciążenie dobierz tak, by zrobić pełny zakres. Barki nisko, łokcie w tył.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Dip_Machine/0.webp",
+    "img/Dip_Machine/1.webp"
+   ]
+  },
+  {
+   "id": "Bench_Dips",
+   "namePl": "Pompki w podporze tyłem",
+   "nameEn": "Bench Dips",
+   "pattern": "push_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Dłonie na krawędzi krzesła lub ławki, plecy blisko niej. Schodź tylko do kąta 90° w łokciach — głębiej obciąża barki.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Bench_Dips/0.webp",
+    "img/Bench_Dips/1.webp"
+   ]
+  },
+  {
+   "id": "Cross_Over_-_With_Bands",
+   "namePl": "Rozpiętki z gumą",
+   "nameEn": "Cross Over - With Bands",
+   "pattern": "push_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Guma zaczepiona za tobą na wysokości barków. Ramiona lekko ugięte, łącz dłonie przed klatką.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Cross_Over_-_With_Bands/0.webp",
+    "img/Cross_Over_-_With_Bands/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Flyes",
+   "namePl": "Rozpiętki z hantlami na ławce",
+   "nameEn": "Dumbbell Flyes",
+   "pattern": "push_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "cue": "Łokcie lekko ugięte i stałe. Opuszczaj do linii barków, nie niżej.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Dumbbell_Flyes/0.webp",
+    "img/Dumbbell_Flyes/1.webp"
+   ]
+  },
+  {
+   "id": "Butterfly",
+   "namePl": "Rozpiętki na maszynie",
+   "nameEn": "Butterfly",
+   "pattern": "push_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Uchwyty na wysokości klatki. Łącz ramiona przed sobą, wracaj powoli do rozciągnięcia.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Butterfly/0.webp",
+    "img/Butterfly/1.webp"
+   ]
+  },
+  {
+   "id": "Cable_Crossover",
+   "namePl": "Krzyżowanie linek wyciągu",
+   "nameEn": "Cable Crossover",
+   "pattern": "push_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Lekki pochył, łokcie stale lekko ugięte. Prowadź dłonie łukiem w dół do środka.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Cable_Crossover/0.webp",
+    "img/Cable_Crossover/1.webp"
+   ]
+  },
+  {
+   "id": "Triceps_Pushdown_-_Rope_Attachment",
+   "namePl": "Prostowanie ramion na wyciągu z liną",
+   "nameEn": "Triceps Pushdown - Rope Attachment",
+   "pattern": "push_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Łokcie przyklejone do boków. Na dole rozciągnij linę na boki i zatrzymaj.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Triceps_Pushdown_-_Rope_Attachment/0.webp",
+    "img/Triceps_Pushdown_-_Rope_Attachment/1.webp"
+   ]
+  },
+  {
+   "id": "Band_Skull_Crusher",
+   "namePl": "Prostowanie ramion leżąc z gumą",
+   "nameEn": "Band Skull Crusher",
+   "pattern": "push_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Guma zaczepiona za głową, łokcie skierowane w sufit. Ruch tylko w łokciach.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Band_Skull_Crusher/0.webp",
+    "img/Band_Skull_Crusher/1.webp"
+   ]
+  },
+  {
+   "id": "EZ-Bar_Skullcrusher",
+   "namePl": "Wyciskanie francuskie sztangą łamaną",
+   "nameEn": "EZ-Bar Skullcrusher",
+   "pattern": "push_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "ez_bar",
+    "bench"
+   ],
+   "cue": "Łokcie nieruchome, sztanga schodzi do czoła lub za głowę. Kontroluj, nie spiesz się.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/EZ-Bar_Skullcrusher/0.webp",
+    "img/EZ-Bar_Skullcrusher/1.webp"
+   ]
+  },
+  {
+   "id": "Tricep_Dumbbell_Kickback",
+   "namePl": "Prostowanie ramienia w opadzie z hantlem",
+   "nameEn": "Tricep Dumbbell Kickback",
+   "pattern": "push_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "dumbbell"
+   ],
+   "cue": "Ramię równolegle do tułowia, rusza się tylko przedramię. Na końcu pełny wyprost i krótka pauza.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Tricep_Dumbbell_Kickback/0.webp",
+    "img/Tricep_Dumbbell_Kickback/1.webp"
+   ]
+  },
+  {
+   "id": "One-Arm_Kettlebell_Military_Press_To_The_Side",
+   "namePl": "Wyciskanie kettlebella nad głowę jednorącz",
+   "nameEn": "One-Arm Kettlebell Military Press To The Side",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Z pozycji przy barku wyciskaj w górę, na końcu biceps przy uchu. Napnij pośladki i brzuch — bez wyginania lędźwi.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/One-Arm_Kettlebell_Military_Press_To_The_Side/0.webp",
+    "img/One-Arm_Kettlebell_Military_Press_To_The_Side/1.webp"
+   ]
+  },
+  {
+   "id": "One-Arm_Kettlebell_Push_Press",
+   "namePl": "Wyciskanie z podbiciem kettlebellem",
+   "nameEn": "One-Arm Kettlebell Push Press",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Krótkie ugięcie kolan i dynamiczny wyprost pomagają wypchnąć ciężar nad głowę. Opuszczaj kontrolowanie do barku.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/One-Arm_Kettlebell_Push_Press/0.webp",
+    "img/One-Arm_Kettlebell_Push_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Kettlebell_Arnold_Press",
+   "namePl": "Wyciskanie Arnolda kettlebellem",
+   "nameEn": "Kettlebell Arnold Press",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Startuj z dłonią skierowaną do siebie, w trakcie wyciskania obracaj ją na zewnątrz. Ruch płynny, bez bujania.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Kettlebell_Arnold_Press/0.webp",
+    "img/Kettlebell_Arnold_Press/1.webp"
+   ]
+  },
+  {
+   "id": "One-Arm_Kettlebell_Jerk",
+   "namePl": "Podrzut kettlebella jednorącz",
+   "nameEn": "One-Arm Kettlebell Jerk",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Podbicie z nóg, potem szybkie wejście pod ciężar w drugim ugięciu kolan. Wymaga dobrej techniki — zacznij od wyciskania z podbiciem.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/One-Arm_Kettlebell_Jerk/0.webp",
+    "img/One-Arm_Kettlebell_Jerk/1.webp"
+   ]
+  },
+  {
+   "id": "Shoulder_Press_-_With_Bands",
+   "namePl": "Wyciskanie nad głowę z gumą",
+   "nameEn": "Shoulder Press - With Bands",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Stań na gumie, uchwyty przy barkach. Wyciskaj pionowo w górę, żebra w dół.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Shoulder_Press_-_With_Bands/0.webp",
+    "img/Shoulder_Press_-_With_Bands/1.webp"
+   ]
+  },
+  {
+   "id": "Handstand_Push-Ups",
+   "namePl": "Pompki w staniu na rękach przy ścianie",
+   "nameEn": "Handstand Push-Ups",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Stopy na ścianie, głowa schodzi w trójkąt między dłonie. Łatwiejsza wersja: pompki w pozycji „pike” z biodrami w górze.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "expert",
+   "images": [
+    "img/Handstand_Push-Ups/0.webp",
+    "img/Handstand_Push-Ups/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Military_Press",
+   "namePl": "Wyciskanie żołnierskie stojąc",
+   "nameEn": "Standing Military Press",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Sztanga z górnej części klatki nad głowę, głowa lekko cofa się i wraca pod sztangę. Pośladki i brzuch napięte.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Standing_Military_Press/0.webp",
+    "img/Standing_Military_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Shoulder_Press",
+   "namePl": "Wyciskanie hantli nad głowę siedząc",
+   "nameEn": "Dumbbell Shoulder Press",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "cue": "Oparcie prawie pionowe, hantle startują przy barkach. Wyciskaj do wyprostu, nie zderzaj na górze.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Dumbbell_Shoulder_Press/0.webp",
+    "img/Dumbbell_Shoulder_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Dumbbell_Press",
+   "namePl": "Wyciskanie hantli nad głowę stojąc",
+   "nameEn": "Standing Dumbbell Press",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell"
+   ],
+   "cue": "Stopy na szerokość bioder, brzuch napięty. Wyciskaj bez odchylania się w tył.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Standing_Dumbbell_Press/0.webp",
+    "img/Standing_Dumbbell_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Arnold_Dumbbell_Press",
+   "namePl": "Wyciskanie Arnolda hantlami",
+   "nameEn": "Arnold Dumbbell Press",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "cue": "Dłonie zaczynają skierowane do ciebie i obracają się w trakcie ruchu. Opuszczaj spokojnie.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Arnold_Dumbbell_Press/0.webp",
+    "img/Arnold_Dumbbell_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Machine_Shoulder_Military_Press",
+   "namePl": "Wyciskanie nad głowę na maszynie",
+   "nameEn": "Machine Shoulder (Military) Press",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Uchwyty na wysokości barków. Plecy przy oparciu, wyciskaj bez blokowania łokci.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Machine_Shoulder_Military_Press/0.webp",
+    "img/Machine_Shoulder_Military_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Single-Arm_Linear_Jammer",
+   "namePl": "Wyciskanie landmine jednorącz",
+   "nameEn": "Single-Arm Linear Jammer",
+   "pattern": "push_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Koniec sztangi zaczepiony w rogu lub landmine, wyciskaj ukośnie w górę. Łagodny dla barków wariant wyciskania nad głowę.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Single-Arm_Linear_Jammer/0.webp",
+    "img/Single-Arm_Linear_Jammer/1.webp"
+   ]
+  },
+  {
+   "id": "Side_Lateral_Raise",
+   "namePl": "Unoszenie hantli bokiem",
+   "nameEn": "Side Lateral Raise",
+   "pattern": "push_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell"
+   ],
+   "cue": "Ramiona lekko ugięte, unoś do wysokości barków. Prowadź łokciami, nie dłońmi.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Side_Lateral_Raise/0.webp",
+    "img/Side_Lateral_Raise/1.webp"
+   ]
+  },
+  {
+   "id": "Lateral_Raise_-_With_Bands",
+   "namePl": "Unoszenie ramion bokiem z gumą",
+   "nameEn": "Lateral Raise - With Bands",
+   "pattern": "push_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Stań na gumie, unoś ramiona bokiem do linii barków. Wracaj powoli, nie puszczaj napięcia.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Lateral_Raise_-_With_Bands/0.webp",
+    "img/Lateral_Raise_-_With_Bands/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Low-Pulley_Deltoid_Raise",
+   "namePl": "Unoszenie ramienia bokiem na wyciągu",
+   "nameEn": "Standing Low-Pulley Deltoid Raise",
+   "pattern": "push_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Bokiem do wyciągu dolnego, linka przed ciałem. Unoś do linii barku, bez bujania.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Standing_Low-Pulley_Deltoid_Raise/0.webp",
+    "img/Standing_Low-Pulley_Deltoid_Raise/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Scaption",
+   "namePl": "Unoszenie hantli w płaszczyźnie łopatki",
+   "nameEn": "Dumbbell Scaption",
+   "pattern": "push_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell"
+   ],
+   "cue": "Ramiona unoszone w literę Y, ok. 30° przed linią boczną. Kciuki w górę, łagodne dla barków.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Dumbbell_Scaption/0.webp",
+    "img/Dumbbell_Scaption/1.webp"
+   ]
+  },
+  {
+   "id": "Triceps_Overhead_Extension_with_Rope",
+   "namePl": "Prostowanie ramion nad głową na wyciągu",
+   "nameEn": "Triceps Overhead Extension with Rope",
+   "pattern": "push_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Tyłem do wyciągu, lina za głową. Prostuj ramiona w przód i w górę, łokcie stabilnie.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Triceps_Overhead_Extension_with_Rope/0.webp",
+    "img/Triceps_Overhead_Extension_with_Rope/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Dumbbell_Triceps_Extension",
+   "namePl": "Prostowanie ramion nad głową z hantlem",
+   "nameEn": "Standing Dumbbell Triceps Extension",
+   "pattern": "push_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell"
+   ],
+   "cue": "Hantel trzymany oburącz za głową. Łokcie blisko głowy, nie rozchylaj ich.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Standing_Dumbbell_Triceps_Extension/0.webp",
+    "img/Standing_Dumbbell_Triceps_Extension/1.webp"
+   ]
+  },
+  {
+   "id": "Speed_Band_Overhead_Triceps",
+   "namePl": "Prostowanie ramion nad głową z gumą",
+   "nameEn": "Speed Band Overhead Triceps",
+   "pattern": "push_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Guma zaczepiona nisko za tobą, dłonie za głową. Prostuj ramiona nad głowę, łokcie w miejscu.",
+   "primaryMuscles": [
+    "triceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Speed_Band_Overhead_Triceps/0.webp",
+    "img/Speed_Band_Overhead_Triceps/1.webp"
+   ]
+  },
+  {
+   "id": "One-Arm_Kettlebell_Row",
+   "namePl": "Wiosłowanie kettlebellem jednorącz",
+   "nameEn": "One-Arm Kettlebell Row",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell/dumbbell"
+   ],
+   "cue": "Oprzyj wolną rękę na kolanie lub krześle, plecy równolegle do podłogi. Ciągnij łokciem w stronę biodra, nie skręcaj tułowia.",
+   "primaryMuscles": [
+    "middle back"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/One-Arm_Kettlebell_Row/0.webp",
+    "img/One-Arm_Kettlebell_Row/1.webp"
+   ]
+  },
+  {
+   "id": "Bent_Over_Two-Dumbbell_Row",
+   "namePl": "Wiosłowanie hantlami w opadzie",
+   "nameEn": "Bent Over Two-Dumbbell Row",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell"
+   ],
+   "cue": "Tułów pochylony ok. 45°, plecy proste. Przyciągaj hantle do bioder, ściągaj łopatki.",
+   "primaryMuscles": [
+    "middle back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Bent_Over_Two-Dumbbell_Row/0.webp",
+    "img/Bent_Over_Two-Dumbbell_Row/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Incline_Row",
+   "namePl": "Wiosłowanie hantlami leżąc na skosie",
+   "nameEn": "Dumbbell Incline Row",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "cue": "Brzuchem na ławce skośnej — plecy odciążone. Ciągnij łokcie w tył i zatrzymaj na górze.",
+   "primaryMuscles": [
+    "middle back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Dumbbell_Incline_Row/0.webp",
+    "img/Dumbbell_Incline_Row/1.webp"
+   ]
+  },
+  {
+   "id": "Bent_Over_Barbell_Row",
+   "namePl": "Wiosłowanie sztangą w opadzie",
+   "nameEn": "Bent Over Barbell Row",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Tułów pochylony, sztanga przyciągana do dolnej części brzucha. Bez szarpania tułowiem.",
+   "primaryMuscles": [
+    "middle back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Bent_Over_Barbell_Row/0.webp",
+    "img/Bent_Over_Barbell_Row/1.webp"
+   ]
+  },
+  {
+   "id": "T-Bar_Row_with_Handle",
+   "namePl": "Wiosłowanie T-bar",
+   "nameEn": "T-Bar Row with Handle",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Koniec sztangi w rogu, uchwyt V pod gryfem. Plecy proste, przyciągaj do brzucha.",
+   "primaryMuscles": [
+    "middle back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/T-Bar_Row_with_Handle/0.webp",
+    "img/T-Bar_Row_with_Handle/1.webp"
+   ]
+  },
+  {
+   "id": "Seated_Cable_Rows",
+   "namePl": "Wiosłowanie siedząc na wyciągu",
+   "nameEn": "Seated Cable Rows",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Tułów pionowo, nie odchylaj się w tył. Przyciągaj uchwyt do brzucha, łopatki razem.",
+   "primaryMuscles": [
+    "middle back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Seated_Cable_Rows/0.webp",
+    "img/Seated_Cable_Rows/1.webp"
+   ]
+  },
+  {
+   "id": "Seated_One-arm_Cable_Pulley_Rows",
+   "namePl": "Wiosłowanie jednorącz na wyciągu dolnym",
+   "nameEn": "Seated One-arm Cable Pulley Rows",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Ciągnij łokieć w tył przy tułowiu, lekka rotacja dopuszczalna na końcu. Wracaj do pełnego rozciągnięcia.",
+   "primaryMuscles": [
+    "middle back"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Seated_One-arm_Cable_Pulley_Rows/0.webp",
+    "img/Seated_One-arm_Cable_Pulley_Rows/1.webp"
+   ]
+  },
+  {
+   "id": "Leverage_Iso_Row",
+   "namePl": "Wiosłowanie na maszynie",
+   "nameEn": "Leverage Iso Row",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Klatka przy podparciu, ciągnij uchwyty łokciami. Na końcu ściśnij łopatki.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Leverage_Iso_Row/0.webp",
+    "img/Leverage_Iso_Row/1.webp"
+   ]
+  },
+  {
+   "id": "Leverage_High_Row",
+   "namePl": "Wiosłowanie górne na maszynie",
+   "nameEn": "Leverage High Row",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Ciągnij uchwyty w dół i w tył do wysokości klatki. Klatka wysoko, barki nisko.",
+   "primaryMuscles": [
+    "middle back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Leverage_High_Row/0.webp",
+    "img/Leverage_High_Row/1.webp"
+   ]
+  },
+  {
+   "id": "Lying_T-Bar_Row",
+   "namePl": "Wiosłowanie T-bar leżąc na maszynie",
+   "nameEn": "Lying T-Bar Row",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Klatka na podparciu odciąża lędźwia. Ciągnij do pełnego skurczu łopatek.",
+   "primaryMuscles": [
+    "middle back"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Lying_T-Bar_Row/0.webp",
+    "img/Lying_T-Bar_Row/1.webp"
+   ]
+  },
+  {
+   "id": "Inverted_Row",
+   "namePl": "Wiosłowanie australijskie",
+   "nameEn": "Inverted Row",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Pod sztangą w stojaku lub na suwnicy Smitha, ciało proste jak w desce. Przyciągaj klatkę do drążka; im bardziej poziomo, tym trudniej.",
+   "primaryMuscles": [
+    "middle back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Inverted_Row/0.webp",
+    "img/Inverted_Row/1.webp"
+   ]
+  },
+  {
+   "id": "Back_Flyes_-_With_Bands",
+   "namePl": "Odwrotne rozpiętki z gumą",
+   "nameEn": "Back Flyes - With Bands",
+   "pattern": "pull_horizontal",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Guma zaczepiona przed tobą lub trzymana w dłoniach. Rozciągaj ramiona na boki, ściągając łopatki.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Back_Flyes_-_With_Bands/0.webp",
+    "img/Back_Flyes_-_With_Bands/1.webp"
+   ]
+  },
+  {
+   "id": "Band_Pull_Apart",
+   "namePl": "Rozciąganie gumy przed sobą",
+   "nameEn": "Band Pull Apart",
+   "pattern": "pull_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Ramiona proste przed klatką, rozciągaj gumę do dotknięcia klatki. Łopatki razem, barki nisko.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Band_Pull_Apart/0.webp",
+    "img/Band_Pull_Apart/1.webp"
+   ]
+  },
+  {
+   "id": "Face_Pull",
+   "namePl": "Przyciąganie liny do twarzy",
+   "nameEn": "Face Pull",
+   "pattern": "pull_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Wyciąg na wysokości twarzy, ciągnij linę do oczu rozchylając dłonie. Łokcie wysoko — świetne dla zdrowia barków.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Face_Pull/0.webp",
+    "img/Face_Pull/1.webp"
+   ]
+  },
+  {
+   "id": "Reverse_Flyes",
+   "namePl": "Odwrotne rozpiętki z hantlami w opadzie",
+   "nameEn": "Reverse Flyes",
+   "pattern": "pull_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell"
+   ],
+   "cue": "Pochylony tułów, ramiona lekko ugięte. Unoś hantle bokiem siłą tylnych aktonów barków.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Reverse_Flyes/0.webp",
+    "img/Reverse_Flyes/1.webp"
+   ]
+  },
+  {
+   "id": "Reverse_Machine_Flyes",
+   "namePl": "Odwrotne rozpiętki na maszynie",
+   "nameEn": "Reverse Machine Flyes",
+   "pattern": "pull_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Klatka przy oparciu, rozciągaj ramiona w tył. Ruch kontrolowany, bez szarpania.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Reverse_Machine_Flyes/0.webp",
+    "img/Reverse_Machine_Flyes/1.webp"
+   ]
+  },
+  {
+   "id": "External_Rotation_with_Band",
+   "namePl": "Rotacja zewnętrzna ramienia z gumą",
+   "nameEn": "External Rotation with Band",
+   "pattern": "pull_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bands"
+   ],
+   "cue": "Łokieć przy boku zgięty pod kątem 90°, obracaj przedramię na zewnątrz. Mały ciężar, czysty ruch.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/External_Rotation_with_Band/0.webp",
+    "img/External_Rotation_with_Band/1.webp"
+   ]
+  },
+  {
+   "id": "External_Rotation_with_Cable",
+   "namePl": "Rotacja zewnętrzna ramienia na wyciągu",
+   "nameEn": "External Rotation with Cable",
+   "pattern": "pull_horizontal",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Linka na wysokości łokcia, łokieć przyklejony do boku. Obracaj przedramię na zewnątrz powoli.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/External_Rotation_with_Cable/0.webp",
+    "img/External_Rotation_with_Cable/1.webp"
+   ]
+  },
+  {
+   "id": "Pullups",
+   "namePl": "Podciąganie nachwytem",
+   "nameEn": "Pullups",
+   "pattern": "pull_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "pullup_bar"
+   ],
+   "cue": "Startuj z pełnego zwisu, ściągnij łopatki i ciągnij klatkę do drążka. Bez bujania nogami.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Pullups/0.webp",
+    "img/Pullups/1.webp"
+   ]
+  },
+  {
+   "id": "Chin-Up",
+   "namePl": "Podciąganie podchwytem",
+   "nameEn": "Chin-Up",
+   "pattern": "pull_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "pullup_bar"
+   ],
+   "cue": "Dłonie skierowane do siebie, na szerokość barków. Broda nad drążek, opuszczaj się do pełnego zwisu.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Chin-Up/0.webp",
+    "img/Chin-Up/1.webp"
+   ]
+  },
+  {
+   "id": "Band_Assisted_Pull-Up",
+   "namePl": "Podciąganie z asystą gumy",
+   "nameEn": "Band Assisted Pull-Up",
+   "pattern": "pull_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "pullup_bar",
+    "bands"
+   ],
+   "cue": "Guma zaczepiona o drążek pod kolanem lub stopą. Grubsza guma = większa pomoc.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Band_Assisted_Pull-Up/0.webp",
+    "img/Band_Assisted_Pull-Up/1.webp"
+   ]
+  },
+  {
+   "id": "Weighted_Pull_Ups",
+   "namePl": "Podciąganie z obciążeniem",
+   "nameEn": "Weighted Pull Ups",
+   "pattern": "pull_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "pullup_bar"
+   ],
+   "cue": "Obciążenie na pasie lub hantel między stopami. Tylko gdy robisz czysto 10+ podciągnięć.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Weighted_Pull_Ups/0.webp",
+    "img/Weighted_Pull_Ups/1.webp"
+   ]
+  },
+  {
+   "id": "Scapular_Pull-Up",
+   "namePl": "Podciąganie łopatkowe",
+   "nameEn": "Scapular Pull-Up",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "pullup_bar"
+   ],
+   "cue": "W zwisie na prostych rękach ściągaj łopatki w dół, unosząc ciało o kilka centymetrów. Uczy aktywnego zwisu.",
+   "primaryMuscles": [
+    "traps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Scapular_Pull-Up/0.webp",
+    "img/Scapular_Pull-Up/1.webp"
+   ]
+  },
+  {
+   "id": "Wide-Grip_Lat_Pulldown",
+   "namePl": "Ściąganie drążka szerokim chwytem",
+   "nameEn": "Wide-Grip Lat Pulldown",
+   "pattern": "pull_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Drążek do górnej części klatki, lekki odchył. Myśl o ciągnięciu łokciami w dół.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Wide-Grip_Lat_Pulldown/0.webp",
+    "img/Wide-Grip_Lat_Pulldown/1.webp"
+   ]
+  },
+  {
+   "id": "Close-Grip_Front_Lat_Pulldown",
+   "namePl": "Ściąganie drążka wąskim chwytem",
+   "nameEn": "Close-Grip Front Lat Pulldown",
+   "pattern": "pull_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Chwyt węższy niż barki. Klatka wysoko, drążek do mostka.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Close-Grip_Front_Lat_Pulldown/0.webp",
+    "img/Close-Grip_Front_Lat_Pulldown/1.webp"
+   ]
+  },
+  {
+   "id": "Underhand_Cable_Pulldowns",
+   "namePl": "Ściąganie drążka podchwytem",
+   "nameEn": "Underhand Cable Pulldowns",
+   "pattern": "pull_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Podchwyt na szerokość barków, mocniej angażuje biceps. Pełny zakres w górę.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Underhand_Cable_Pulldowns/0.webp",
+    "img/Underhand_Cable_Pulldowns/1.webp"
+   ]
+  },
+  {
+   "id": "V-Bar_Pulldown",
+   "namePl": "Ściąganie uchwytu V",
+   "nameEn": "V-Bar Pulldown",
+   "pattern": "pull_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Uchwyt neutralny, przyciągaj do mostka. Łokcie blisko tułowia.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/V-Bar_Pulldown/0.webp",
+    "img/V-Bar_Pulldown/1.webp"
+   ]
+  },
+  {
+   "id": "One_Arm_Lat_Pulldown",
+   "namePl": "Ściąganie jednorącz na wyciągu",
+   "nameEn": "One Arm Lat Pulldown",
+   "pattern": "pull_vertical",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Ciągnij łokieć w dół do boku. Dobry na wyrównanie stron.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/One_Arm_Lat_Pulldown/0.webp",
+    "img/One_Arm_Lat_Pulldown/1.webp"
+   ]
+  },
+  {
+   "id": "Straight-Arm_Pulldown",
+   "namePl": "Ściąganie drążka prostymi ramionami",
+   "nameEn": "Straight-Arm Pulldown",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Ramiona prawie proste, prowadź drążek łukiem do ud. Napinasz najszerszy grzbietu, nie triceps.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Straight-Arm_Pulldown/0.webp",
+    "img/Straight-Arm_Pulldown/1.webp"
+   ]
+  },
+  {
+   "id": "Bent-Arm_Dumbbell_Pullover",
+   "namePl": "Przenoszenie ciężaru za głowę (pullover)",
+   "nameEn": "Bent-Arm Dumbbell Pullover",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell/kettlebell"
+   ],
+   "cue": "Leżąc na ławce lub podłodze, ciężar oburącz nad klatką. Opuszczaj za głowę z lekko ugiętymi łokciami i wracaj siłą pleców.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Bent-Arm_Dumbbell_Pullover/0.webp",
+    "img/Bent-Arm_Dumbbell_Pullover/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Bicep_Curl",
+   "namePl": "Uginanie ramion z hantlami",
+   "nameEn": "Dumbbell Bicep Curl",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell"
+   ],
+   "cue": "Łokcie przy bokach, unoś bez bujania tułowiem. Opuszczaj wolno.",
+   "primaryMuscles": [
+    "biceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Dumbbell_Bicep_Curl/0.webp",
+    "img/Dumbbell_Bicep_Curl/1.webp"
+   ]
+  },
+  {
+   "id": "Hammer_Curls",
+   "namePl": "Uginanie ramion chwytem młotkowym",
+   "nameEn": "Hammer Curls",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell"
+   ],
+   "cue": "Kciuki w górę przez cały ruch. Angażuje też przedramiona.",
+   "primaryMuscles": [
+    "biceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Hammer_Curls/0.webp",
+    "img/Hammer_Curls/1.webp"
+   ]
+  },
+  {
+   "id": "Barbell_Curl",
+   "namePl": "Uginanie ramion ze sztangą",
+   "nameEn": "Barbell Curl",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Chwyt na szerokość barków, łokcie nieruchomo. Bez odchylania się w tył.",
+   "primaryMuscles": [
+    "biceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Barbell_Curl/0.webp",
+    "img/Barbell_Curl/1.webp"
+   ]
+  },
+  {
+   "id": "EZ-Bar_Curl",
+   "namePl": "Uginanie ramion sztangą łamaną",
+   "nameEn": "EZ-Bar Curl",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "ez_bar"
+   ],
+   "cue": "Łamany gryf odciąża nadgarstki. Pełny zakres, kontrolowane opuszczanie.",
+   "primaryMuscles": [
+    "biceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/EZ-Bar_Curl/0.webp",
+    "img/EZ-Bar_Curl/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Biceps_Cable_Curl",
+   "namePl": "Uginanie ramion na wyciągu dolnym",
+   "nameEn": "Standing Biceps Cable Curl",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Stałe napięcie przez cały zakres. Łokcie przy bokach.",
+   "primaryMuscles": [
+    "biceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Standing_Biceps_Cable_Curl/0.webp",
+    "img/Standing_Biceps_Cable_Curl/1.webp"
+   ]
+  },
+  {
+   "id": "Cable_Hammer_Curls_-_Rope_Attachment",
+   "namePl": "Uginanie młotkowe na wyciągu z liną",
+   "nameEn": "Cable Hammer Curls - Rope Attachment",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Lina w chwycie neutralnym, uginaj do barków. Bez pomagania sobie tułowiem.",
+   "primaryMuscles": [
+    "biceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Cable_Hammer_Curls_-_Rope_Attachment/0.webp",
+    "img/Cable_Hammer_Curls_-_Rope_Attachment/1.webp"
+   ]
+  },
+  {
+   "id": "Incline_Dumbbell_Curl",
+   "namePl": "Uginanie ramion na ławce skośnej",
+   "nameEn": "Incline Dumbbell Curl",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "cue": "Ramiona zwisają za tułowiem — biceps mocno rozciągnięty. Mniejszy ciężar niż zwykle.",
+   "primaryMuscles": [
+    "biceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Incline_Dumbbell_Curl/0.webp",
+    "img/Incline_Dumbbell_Curl/1.webp"
+   ]
+  },
+  {
+   "id": "Machine_Preacher_Curls",
+   "namePl": "Uginanie ramion na modlitewniku",
+   "nameEn": "Machine Preacher Curls",
+   "pattern": "pull_vertical",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Tył ramion na podparciu. Nie prostuj gwałtownie na dole.",
+   "primaryMuscles": [
+    "biceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Machine_Preacher_Curls/0.webp",
+    "img/Machine_Preacher_Curls/1.webp"
+   ]
+  },
+  {
+   "id": "Plank",
+   "namePl": "Deska",
+   "nameEn": "Plank",
+   "pattern": "core",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Przedramiona pod barkami, ciało w linii prostej. Napnij pośladki i brzuch, nie zapadaj się w lędźwiach.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Plank/0.webp",
+    "img/Plank/1.webp"
+   ]
+  },
+  {
+   "id": "Side_Bridge",
+   "namePl": "Deska boczna",
+   "nameEn": "Side Bridge",
+   "pattern": "core",
+   "role": "main",
+   "mode": "time",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Łokieć pod barkiem, biodra wysoko. Łatwiej: z ugiętymi kolanami.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Side_Bridge/0.webp",
+    "img/Side_Bridge/1.webp"
+   ]
+  },
+  {
+   "id": "Dead_Bug",
+   "namePl": "Martwy robak",
+   "nameEn": "Dead Bug",
+   "pattern": "core",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Leżąc na plecach, lędźwia dociśnięte do podłogi. Opuszczaj na zmianę przeciwną rękę i nogę, nie tracąc kontaktu pleców z podłogą.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Dead_Bug/0.webp",
+    "img/Dead_Bug/1.webp"
+   ]
+  },
+  {
+   "id": "Pallof_Press",
+   "namePl": "Pallof press",
+   "nameEn": "Pallof Press",
+   "pattern": "core",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "cable/bands"
+   ],
+   "cue": "Bokiem do wyciągu lub zaczepionej gumy, wypychaj uchwyt przed klatkę. Nie pozwól się obrócić — to ćwiczenie antyrotacyjne.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Pallof_Press/0.webp",
+    "img/Pallof_Press/1.webp"
+   ]
+  },
+  {
+   "id": "Barbell_Ab_Rollout_-_On_Knees",
+   "namePl": "Rollout ze sztangą z kolan",
+   "nameEn": "Barbell Ab Rollout - On Knees",
+   "pattern": "core",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "barbell"
+   ],
+   "cue": "Z klęku toczysz sztangę do przodu, plecy nie wyginają się. Wracaj siłą brzucha, nie bioder.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "expert",
+   "images": [
+    "img/Barbell_Ab_Rollout_-_On_Knees/0.webp",
+    "img/Barbell_Ab_Rollout_-_On_Knees/1.webp"
+   ]
+  },
+  {
+   "id": "Exercise_Ball_Pull-In",
+   "namePl": "Przyciąganie kolan na piłce",
+   "nameEn": "Exercise Ball Pull-In",
+   "pattern": "core",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "exercise_ball"
+   ],
+   "cue": "Podpór przodem, golenie na piłce. Przyciągaj kolana do klatki, biodra nie opadają.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Exercise_Ball_Pull-In/0.webp",
+    "img/Exercise_Ball_Pull-In/1.webp"
+   ]
+  },
+  {
+   "id": "Hanging_Leg_Raise",
+   "namePl": "Unoszenie nóg w zwisie",
+   "nameEn": "Hanging Leg Raise",
+   "pattern": "core",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "pullup_bar"
+   ],
+   "cue": "W zwisie unoś nogi bez bujania, podwijając miednicę. Łatwiej: z ugiętymi kolanami.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "expert",
+   "images": [
+    "img/Hanging_Leg_Raise/0.webp",
+    "img/Hanging_Leg_Raise/1.webp"
+   ]
+  },
+  {
+   "id": "Knee_Hip_Raise_On_Parallel_Bars",
+   "namePl": "Unoszenie kolan na poręczach",
+   "nameEn": "Knee/Hip Raise On Parallel Bars",
+   "pattern": "core",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "dip_bars"
+   ],
+   "cue": "W podporze na poręczach lub przedramionach unoś kolana do klatki. Plecy przy oparciu, bez bujania.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Knee_Hip_Raise_On_Parallel_Bars/0.webp",
+    "img/Knee_Hip_Raise_On_Parallel_Bars/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Cable_Wood_Chop",
+   "namePl": "Drwal na wyciągu",
+   "nameEn": "Standing Cable Wood Chop",
+   "pattern": "core",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Ruch po skosie z góry na dół, rotacja z tułowia i bioder. Ramiona prawie proste.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Standing_Cable_Wood_Chop/0.webp",
+    "img/Standing_Cable_Wood_Chop/1.webp"
+   ]
+  },
+  {
+   "id": "Kettlebell_Turkish_Get-Up_Lunge_style",
+   "namePl": "Tureckie wstawanie z kettlebellem",
+   "nameEn": "Kettlebell Turkish Get-Up (Lunge style)",
+   "pattern": "core",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Wzrok cały czas na kettlebell, ramię zablokowane nad głową. Przechodź etapami, powoli; zacznij bez ciężaru lub z butem na pięści.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Kettlebell_Turkish_Get-Up_Lunge_style/0.webp",
+    "img/Kettlebell_Turkish_Get-Up_Lunge_style/1.webp"
+   ]
+  },
+  {
+   "id": "Kettlebell_Windmill",
+   "namePl": "Wiatrak z kettlebellem",
+   "nameEn": "Kettlebell Windmill",
+   "pattern": "core",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Kettlebell nad głową, biodro wypchnięte w bok, schodź wolną ręką wzdłuż nogi. Ramię z ciężarem pionowo.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Kettlebell_Windmill/0.webp",
+    "img/Kettlebell_Windmill/1.webp"
+   ]
+  },
+  {
+   "id": "Reverse_Crunch",
+   "namePl": "Odwrotne spięcia brzucha",
+   "nameEn": "Reverse Crunch",
+   "pattern": "core",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Leżąc, przyciągaj kolana do klatki i podwijaj miednicę. Ruch z brzucha, nie z rozpędu.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Reverse_Crunch/0.webp",
+    "img/Reverse_Crunch/1.webp"
+   ]
+  },
+  {
+   "id": "Crunches",
+   "namePl": "Spięcia brzucha",
+   "nameEn": "Crunches",
+   "pattern": "core",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Unoś tylko łopatki, lędźwia zostają na podłodze. Nie ciągnij głowy rękami.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Crunches/0.webp",
+    "img/Crunches/1.webp"
+   ]
+  },
+  {
+   "id": "Russian_Twist",
+   "namePl": "Rosyjski skręt",
+   "nameEn": "Russian Twist",
+   "pattern": "core",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Siad z odchylonym tułowiem, skręcaj tułów na boki. Można z kettlebellem; plecy proste.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Russian_Twist/0.webp",
+    "img/Russian_Twist/1.webp"
+   ]
+  },
+  {
+   "id": "Cable_Crunch",
+   "namePl": "Spięcia brzucha na wyciągu klęcząc",
+   "nameEn": "Cable Crunch",
+   "pattern": "core",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "cable"
+   ],
+   "cue": "Lina przy głowie, zwijaj tułów w dół siłą brzucha. Biodra nieruchomo.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Cable_Crunch/0.webp",
+    "img/Cable_Crunch/1.webp"
+   ]
+  },
+  {
+   "id": "Kettlebell_Figure_8",
+   "namePl": "Ósemki z kettlebellem",
+   "nameEn": "Kettlebell Figure 8",
+   "pattern": "core",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "W pozycji półprzysiadu przekładaj kettlebell ósemką między nogami. Plecy proste, rytm płynny.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Kettlebell_Figure_8/0.webp",
+    "img/Kettlebell_Figure_8/1.webp"
+   ]
+  },
+  {
+   "id": "Flutter_Kicks",
+   "namePl": "Nożyce",
+   "nameEn": "Flutter Kicks",
+   "pattern": "core",
+   "role": "accessory",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Leżąc, nogi tuż nad podłogą, szybkie naprzemienne ruchy. Lędźwia dociśnięte.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Flutter_Kicks/0.webp",
+    "img/Flutter_Kicks/1.webp"
+   ]
+  },
+  {
+   "id": "Leg_Pull-In",
+   "namePl": "Przyciąganie kolan leżąc",
+   "nameEn": "Leg Pull-In",
+   "pattern": "core",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Leżąc na plecach z dłońmi pod pośladkami, przyciągaj kolana do klatki i prostuj nogi nad podłogą.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Leg_Pull-In/0.webp",
+    "img/Leg_Pull-In/1.webp"
+   ]
+  },
+  {
+   "id": "Air_Bike",
+   "namePl": "Rowerek",
+   "nameEn": "Air Bike",
+   "pattern": "core",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Łokieć do przeciwnego kolana, druga noga prosta. Wolno i dokładnie zamiast szybko.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Air_Bike/0.webp",
+    "img/Air_Bike/1.webp"
+   ]
+  },
+  {
+   "id": "Dumbbell_Side_Bend",
+   "namePl": "Skłony boczne z obciążeniem",
+   "nameEn": "Dumbbell Side Bend",
+   "pattern": "core",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "dumbbell/kettlebell"
+   ],
+   "cue": "Ciężar w jednej ręce, skłon w bok i powrót. Ruch w płaszczyźnie czołowej, bez pochylania do przodu.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Dumbbell_Side_Bend/0.webp",
+    "img/Dumbbell_Side_Bend/1.webp"
+   ]
+  },
+  {
+   "id": "Ab_Crunch_Machine",
+   "namePl": "Spięcia brzucha na maszynie",
+   "nameEn": "Ab Crunch Machine",
+   "pattern": "core",
+   "role": "accessory",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "machine"
+   ],
+   "cue": "Zwijaj tułów siłą brzucha, nie rąk. Wracaj powoli.",
+   "primaryMuscles": [
+    "abdominals"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Ab_Crunch_Machine/0.webp",
+    "img/Ab_Crunch_Machine/1.webp"
+   ]
+  },
+  {
+   "id": "Farmers_Walk",
+   "namePl": "Spacer farmera",
+   "nameEn": "Farmer's Walk",
+   "pattern": "carry",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "dumbbell/kettlebell"
+   ],
+   "cue": "Ciężar w dłoniach, wyprostowana sylwetka, krótkie szybkie kroki. Z jednym kettlebellem to spacer walizkowy — nie przechylaj się i zmieniaj rękę.",
+   "primaryMuscles": [
+    "forearms"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Farmers_Walk/0.webp",
+    "img/Farmers_Walk/1.webp"
+   ]
+  },
+  {
+   "id": "Mountain_Climbers",
+   "namePl": "Wspinaczka górska",
+   "nameEn": "Mountain Climbers",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "W podporze przodem przyciągaj kolana na zmianę do klatki. Biodra nisko, tempo równe.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Mountain_Climbers/0.webp",
+    "img/Mountain_Climbers/1.webp"
+   ]
+  },
+  {
+   "id": "Star_Jump",
+   "namePl": "Wyskok gwiazda",
+   "nameEn": "Star Jump",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Z półprzysiadu wyskok z rozłożeniem rąk i nóg. Ląduj miękko na ugiętych nogach.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Star_Jump/0.webp",
+    "img/Star_Jump/1.webp"
+   ]
+  },
+  {
+   "id": "Freehand_Jump_Squat",
+   "namePl": "Przysiad z wyskokiem",
+   "nameEn": "Freehand Jump Squat",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Przysiad i dynamiczny wyskok. Ląduj cicho, od razu płynnie przechodząc w kolejny przysiad.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Freehand_Jump_Squat/0.webp",
+    "img/Freehand_Jump_Squat/1.webp"
+   ]
+  },
+  {
+   "id": "Fast_Skipping",
+   "namePl": "Skip A w miejscu",
+   "nameEn": "Fast Skipping",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Szybkie, wysokie unoszenie kolan, praca ramion. Ląduj na przedniej części stopy.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Fast_Skipping/0.webp",
+    "img/Fast_Skipping/1.webp"
+   ]
+  },
+  {
+   "id": "Knee_Tuck_Jump",
+   "namePl": "Wyskok z przyciąganiem kolan",
+   "nameEn": "Knee Tuck Jump",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Wyskok w górę, kolana do klatki. Ląduj miękko — wymagające dla kolan, pomiń przy dolegliwościach.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Knee_Tuck_Jump/0.webp",
+    "img/Knee_Tuck_Jump/1.webp"
+   ]
+  },
+  {
+   "id": "Split_Jump",
+   "namePl": "Wykroki z przeskokiem",
+   "nameEn": "Split Jump",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Z wykroku wyskocz i zmień nogi w powietrzu. Ląduj kontrolowanie, tylne kolano nie uderza o podłogę.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Split_Jump/0.webp",
+    "img/Split_Jump/1.webp"
+   ]
+  },
+  {
+   "id": "Lateral_Bound",
+   "namePl": "Skoki łyżwiarza",
+   "nameEn": "Lateral Bound",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Skacz w bok z jednej nogi na drugą, lądując stabilnie. Druga noga za stopą wspierającą.",
+   "primaryMuscles": [
+    "adductors"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Lateral_Bound/0.webp",
+    "img/Lateral_Bound/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Long_Jump",
+   "namePl": "Skok w dal z miejsca",
+   "nameEn": "Standing Long Jump",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Zamach rąk i wyskok obunóż do przodu. Ląduj w półprzysiadzie, zatrzymaj się przed kolejnym.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Standing_Long_Jump/0.webp",
+    "img/Standing_Long_Jump/1.webp"
+   ]
+  },
+  {
+   "id": "Kettlebell_Thruster",
+   "namePl": "Przysiad z wyciśnięciem kettlebella",
+   "nameEn": "Kettlebell Thruster",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "kettlebell"
+   ],
+   "cue": "Kettlebell przy klatce, przysiad i z wstawania od razu wyciśnięcie nad głowę. Jeden płynny ruch.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Kettlebell_Thruster/0.webp",
+    "img/Kettlebell_Thruster/1.webp"
+   ]
+  },
+  {
+   "id": "Rope_Jumping",
+   "namePl": "Skakanka",
+   "nameEn": "Rope Jumping",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "jump_rope"
+   ],
+   "cue": "Niskie, rytmiczne podskoki na przedniej części stopy. Kręć nadgarstkami, nie całymi ramionami.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Rope_Jumping/0.webp",
+    "img/Rope_Jumping/1.webp"
+   ]
+  },
+  {
+   "id": "Overhead_Slam",
+   "namePl": "Rzut piłką lekarską o podłogę",
+   "nameEn": "Overhead Slam",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "medicine_ball"
+   ],
+   "cue": "Piłka nad głową, rzuć ją z całej siły przed stopy. Złap po odbiciu z prostymi plecami.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Overhead_Slam/0.webp",
+    "img/Overhead_Slam/1.webp"
+   ]
+  },
+  {
+   "id": "Battling_Ropes",
+   "namePl": "Liny bojowe",
+   "nameEn": "Battling Ropes",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "battle_rope"
+   ],
+   "cue": "Półprzysiad, naprzemienne fale linami. Ruch z barków i tułowia, rytm stały.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Battling_Ropes/0.webp",
+    "img/Battling_Ropes/1.webp"
+   ]
+  },
+  {
+   "id": "Sled_Push",
+   "namePl": "Pchanie sań",
+   "nameEn": "Sled Push",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "sled"
+   ],
+   "cue": "Ręce na uchwytach, tułów pochylony, mocne krótkie kroki. Pchaj całym ciałem.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Sled_Push/0.webp",
+    "img/Sled_Push/1.webp"
+   ]
+  },
+  {
+   "id": "Front_Box_Jump",
+   "namePl": "Wskok na skrzynię",
+   "nameEn": "Front Box Jump",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "box"
+   ],
+   "cue": "Wskakuj obunóż, ląduj miękko w półprzysiadzie. Schodź krokiem, nie zeskakuj.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Front_Box_Jump/0.webp",
+    "img/Front_Box_Jump/1.webp"
+   ]
+  },
+  {
+   "id": "Rowing_Stationary",
+   "namePl": "Ergometr wioślarski",
+   "nameEn": "Rowing, Stationary",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "cardio_machine"
+   ],
+   "cue": "Kolejność: nogi, tułów, ręce — i odwrotnie w powrocie. Siła głównie z nóg.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Rowing_Stationary/0.webp",
+    "img/Rowing_Stationary/1.webp"
+   ]
+  },
+  {
+   "id": "Bicycling_Stationary",
+   "namePl": "Rower stacjonarny",
+   "nameEn": "Bicycling, Stationary",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "cardio_machine"
+   ],
+   "cue": "Siodełko na wysokości, przy której noga na dole jest prawie prosta. Interwały lub równe tempo.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Bicycling_Stationary/0.webp",
+    "img/Bicycling_Stationary/1.webp"
+   ]
+  },
+  {
+   "id": "Elliptical_Trainer",
+   "namePl": "Orbitrek",
+   "nameEn": "Elliptical Trainer",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "cardio_machine"
+   ],
+   "cue": "Wyprostowana sylwetka, pracuj rękami i nogami. Łagodny dla stawów.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Elliptical_Trainer/0.webp",
+    "img/Elliptical_Trainer/1.webp"
+   ]
+  },
+  {
+   "id": "Stairmaster",
+   "namePl": "Stepper schodowy",
+   "nameEn": "Stairmaster",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "cardio_machine"
+   ],
+   "cue": "Nie opieraj się ciężko na poręczach. Pełna stopa na stopniu.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Stairmaster/0.webp",
+    "img/Stairmaster/1.webp"
+   ]
+  },
+  {
+   "id": "Running_Treadmill",
+   "namePl": "Bieg na bieżni",
+   "nameEn": "Running, Treadmill",
+   "pattern": "conditioning",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "cardio_machine"
+   ],
+   "cue": "Krótki krok, lądowanie pod biodrem. Lekkie nachylenie 1% imituje bieg na zewnątrz.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Running_Treadmill/0.webp",
+    "img/Running_Treadmill/1.webp"
+   ]
+  },
+  {
+   "id": "Worlds_Greatest_Stretch",
+   "namePl": "Wykrok z rotacją („najlepsze rozciąganie świata”)",
+   "nameEn": "World's Greatest Stretch",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Głęboki wykrok, łokieć do stopy, potem rotacja z ręką w górę. Spokojny oddech w każdej pozycji.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Worlds_Greatest_Stretch/0.webp",
+    "img/Worlds_Greatest_Stretch/1.webp"
+   ]
+  },
+  {
+   "id": "Cat_Stretch",
+   "namePl": "Koci grzbiet",
+   "nameEn": "Cat Stretch",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "W klęku podpartym na przemian zaokrąglaj i wyginaj plecy. Ruch płynny w rytmie oddechu.",
+   "primaryMuscles": [
+    "lower back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Cat_Stretch/0.webp",
+    "img/Cat_Stretch/1.webp"
+   ]
+  },
+  {
+   "id": "Childs_Pose",
+   "namePl": "Pozycja dziecka",
+   "nameEn": "Child's Pose",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Siad na piętach, tułów na udach, ręce wyciągnięte do przodu. Rozluźnij plecy i oddychaj głęboko.",
+   "primaryMuscles": [
+    "lower back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Childs_Pose/0.webp",
+    "img/Childs_Pose/1.webp"
+   ]
+  },
+  {
+   "id": "Inchworm",
+   "namePl": "Gąsienica",
+   "nameEn": "Inchworm",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Ze skłonu przejdź rękami do podporu przodem i wróć. Kolana możliwie proste.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Inchworm/0.webp",
+    "img/Inchworm/1.webp"
+   ]
+  },
+  {
+   "id": "Kneeling_Hip_Flexor",
+   "namePl": "Rozciąganie zginaczy bioder w klęku",
+   "nameEn": "Kneeling Hip Flexor",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Klęk jednonóż, napnij pośladek tylnej nogi i przesuń biodra do przodu. Nie wyginaj lędźwi.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Kneeling_Hip_Flexor/0.webp",
+    "img/Kneeling_Hip_Flexor/1.webp"
+   ]
+  },
+  {
+   "id": "90_90_Hamstring",
+   "namePl": "Rozciąganie dwugłowych leżąc 90/90",
+   "nameEn": "90/90 Hamstring",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Leżąc, udo pionowo trzymane rękami, prostuj kolano do odczucia rozciągania. Bez bólu.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/90_90_Hamstring/0.webp",
+    "img/90_90_Hamstring/1.webp"
+   ]
+  },
+  {
+   "id": "Groiners",
+   "namePl": "Wykrok z łokciem do stopy",
+   "nameEn": "Groiners",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Z podporu przodem przenieś stopę obok dłoni, opuść biodra. Na zmianę strony, płynnie.",
+   "primaryMuscles": [
+    "adductors"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Groiners/0.webp",
+    "img/Groiners/1.webp"
+   ]
+  },
+  {
+   "id": "Arm_Circles",
+   "namePl": "Krążenia ramion",
+   "nameEn": "Arm Circles",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Zaczynaj od małych kół i stopniowo je powiększaj. W obie strony.",
+   "primaryMuscles": [
+    "shoulders"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Arm_Circles/0.webp",
+    "img/Arm_Circles/1.webp"
+   ]
+  },
+  {
+   "id": "Standing_Hip_Circles",
+   "namePl": "Krążenia bioder",
+   "nameEn": "Standing Hip Circles",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "reps",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Ręce na biodrach, rysuj biodrami duże koła. W obie strony.",
+   "primaryMuscles": [
+    "abductors"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Standing_Hip_Circles/0.webp",
+    "img/Standing_Hip_Circles/1.webp"
+   ]
+  },
+  {
+   "id": "Calf_Stretch_Hands_Against_Wall",
+   "namePl": "Rozciąganie łydek przy ścianie",
+   "nameEn": "Calf Stretch Hands Against Wall",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Dłonie na ścianie, tylna noga prosta, pięta na podłodze. Przenieś ciężar do przodu.",
+   "primaryMuscles": [
+    "calves"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Calf_Stretch_Hands_Against_Wall/0.webp",
+    "img/Calf_Stretch_Hands_Against_Wall/1.webp"
+   ]
+  },
+  {
+   "id": "Chest_And_Front_Of_Shoulder_Stretch",
+   "namePl": "Rozciąganie klatki i przodu barku",
+   "nameEn": "Chest And Front Of Shoulder Stretch",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Przedramię na framudze, obróć tułów w przeciwną stronę. Delikatnie, bez bólu w barku.",
+   "primaryMuscles": [
+    "chest"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Chest_And_Front_Of_Shoulder_Stretch/0.webp",
+    "img/Chest_And_Front_Of_Shoulder_Stretch/1.webp"
+   ]
+  },
+  {
+   "id": "Runners_Stretch",
+   "namePl": "Rozciąganie biegacza",
+   "nameEn": "Runner's Stretch",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Z wykroku przenieś biodra w tył i wyprostuj przednią nogę. Palce przedniej stopy do góry.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Runners_Stretch/0.webp",
+    "img/Runners_Stretch/1.webp"
+   ]
+  },
+  {
+   "id": "Hug_Knees_To_Chest",
+   "namePl": "Przyciąganie kolan do klatki leżąc",
+   "nameEn": "Hug Knees To Chest",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Leżąc na plecach, obejmij kolana i przyciągnij do klatki. Rozluźnij lędźwia.",
+   "primaryMuscles": [
+    "lower back"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Hug_Knees_To_Chest/0.webp",
+    "img/Hug_Knees_To_Chest/1.webp"
+   ]
+  },
+  {
+   "id": "On_Your_Side_Quad_Stretch",
+   "namePl": "Rozciąganie czworogłowego leżąc bokiem",
+   "nameEn": "On Your Side Quad Stretch",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": true,
+   "equipment": [
+    "bodyweight"
+   ],
+   "cue": "Leżąc bokiem, przyciągnij piętę do pośladka. Kolana razem, biodro lekko do przodu.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/On_Your_Side_Quad_Stretch/0.webp",
+    "img/On_Your_Side_Quad_Stretch/1.webp"
+   ]
+  },
+  {
+   "id": "Piriformis-SMR",
+   "namePl": "Rolowanie pośladka",
+   "nameEn": "Piriformis-SMR",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": true,
+   "equipment": [
+    "foam_roll"
+   ],
+   "cue": "Usiądź na wałku, kostka na przeciwnym kolanie. Tocz się powoli, zatrzymuj na wrażliwych miejscach.",
+   "primaryMuscles": [
+    "glutes"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Piriformis-SMR/0.webp",
+    "img/Piriformis-SMR/1.webp"
+   ]
+  },
+  {
+   "id": "Quadriceps-SMR",
+   "namePl": "Rolowanie przodu uda",
+   "nameEn": "Quadriceps-SMR",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "foam_roll"
+   ],
+   "cue": "Podpór na przedramionach, wałek pod udami. Roluj od biodra do nad kolano.",
+   "primaryMuscles": [
+    "quadriceps"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Quadriceps-SMR/0.webp",
+    "img/Quadriceps-SMR/1.webp"
+   ]
+  },
+  {
+   "id": "Latissimus_Dorsi-SMR",
+   "namePl": "Rolowanie najszerszego grzbietu",
+   "nameEn": "Latissimus Dorsi-SMR",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": true,
+   "equipment": [
+    "foam_roll"
+   ],
+   "cue": "Leżąc bokiem, wałek pod pachą. Roluj krótko w dół wzdłuż boku.",
+   "primaryMuscles": [
+    "lats"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Latissimus_Dorsi-SMR/0.webp",
+    "img/Latissimus_Dorsi-SMR/1.webp"
+   ]
+  },
+  {
+   "id": "Hamstring-SMR",
+   "namePl": "Rolowanie tyłu uda",
+   "nameEn": "Hamstring-SMR",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": false,
+   "equipment": [
+    "foam_roll"
+   ],
+   "cue": "Wałek pod udami, dłonie za sobą. Roluj od pośladka do kolana.",
+   "primaryMuscles": [
+    "hamstrings"
+   ],
+   "level": "beginner",
+   "images": [
+    "img/Hamstring-SMR/0.webp",
+    "img/Hamstring-SMR/1.webp"
+   ]
+  },
+  {
+   "id": "Iliotibial_Tract-SMR",
+   "namePl": "Rolowanie boku uda",
+   "nameEn": "Iliotibial Tract-SMR",
+   "pattern": "mobility",
+   "role": "main",
+   "mode": "time",
+   "unilateral": true,
+   "equipment": [
+    "foam_roll"
+   ],
+   "cue": "Leżąc bokiem na wałku, toczyj się od biodra do kolana. Może być intensywne — kontroluj nacisk drugą nogą.",
+   "primaryMuscles": [
+    "abductors"
+   ],
+   "level": "intermediate",
+   "images": [
+    "img/Iliotibial_Tract-SMR/0.webp",
+    "img/Iliotibial_Tract-SMR/1.webp"
+   ]
+  }
+ ]
+}

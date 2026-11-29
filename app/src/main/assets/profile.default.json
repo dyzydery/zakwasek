@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "locations": {
+    "home": {
+      "label": "Dom",
+      "equipment": ["bodyweight", "kettlebell", "bands"],
+      "kettlebellsKg": [16]
+    },
+    "gym": {
+      "label": "Siłownia",
+      "equipment": ["bodyweight", "kettlebell", "bands", "dumbbell", "barbell", "ez_bar", "cable", "machine",
+                    "pullup_bar", "dip_bars", "bench", "box", "medicine_ball", "exercise_ball", "foam_roll",
+                    "sled", "cardio_machine", "battle_rope", "jump_rope"]
+    },
+    "hotel": {
+      "label": "Hotel",
+      "equipment": ["bodyweight", "bands"]
+    }
+  },
+  "goal": "ogólna sprawność i zdrowie",
+  "level": "intermediate",
+  "notes": ""
+}
