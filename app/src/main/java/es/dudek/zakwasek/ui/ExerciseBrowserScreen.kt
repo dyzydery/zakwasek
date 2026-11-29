@@ -1,6 +1,14 @@
 package es.dudek.zakwasek.ui
 
-import androidx.compose.foundation.clickable
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.height
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -21,7 +29,6 @@ import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -45,7 +52,7 @@ import es.dudek.zakwasek.model.Exercise
 import es.dudek.zakwasek.model.Locations
 import java.text.Normalizer
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
 @Composable
 fun ExerciseBrowserScreen(
     repo: ExerciseRepository,
@@ -69,7 +76,13 @@ fun ExerciseBrowserScreen(
 
     Scaffold(topBar = {
         TopAppBar(
-            title = { Text("Ćwiczenia (${filtered.size})") },
+            title = {
+                Column {
+                    Text("Atlas ćwiczeń")
+                    Text("${filtered.size} z ${repo.all.size}", style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            },
             navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, "Wstecz") } },
         )
     }) { pad ->
@@ -79,6 +92,7 @@ fun ExerciseBrowserScreen(
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
                 placeholder = { Text("Szukaj (PL lub EN)") },
                 leadingIcon = { Icon(Icons.Default.Search, null) },
+                shape = RoundedCornerShape(50),
                 trailingIcon = { if (query.isNotEmpty()) IconButton(onClick = { query = "" }) { Icon(Icons.Default.Clear, "Wyczyść") } },
                 singleLine = true,
             )
@@ -91,12 +105,24 @@ fun ExerciseBrowserScreen(
             ChipRow {
                 FilterChip(pattern == null, { pattern = null }, { Text("Wszystkie wzorce") })
                 Labels.patterns.forEach { (id, label) ->
-                    FilterChip(pattern == id, { pattern = if (pattern == id) null else id }, { Text(label) })
+                    val c = PatternColors.of(id)
+                    FilterChip(
+                        pattern == id, { pattern = if (pattern == id) null else id }, { Text(label) },
+                        leadingIcon = { Box(Modifier.size(8.dp).clip(RoundedCornerShape(50)).background(c)) },
+                        colors = FilterChipDefaults.filterChipColors(selectedContainerColor = c.copy(alpha = 0.18f), selectedLabelColor = c),
+                    )
                 }
             }
-            HorizontalDivider()
-            LazyColumn(Modifier.fillMaxSize()) {
-                items(filtered, key = { it.id }) { ex -> ExerciseRow(ex) { onOpen(ex.id) } }
+            Spacer(Modifier.height(8.dp))
+            if (filtered.isEmpty()) {
+                Text("Nic nie pasuje do filtrów 🤷", Modifier.padding(32.dp).align(Alignment.CenterHorizontally),
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(bottom = 24.dp)) {
+                filtered.groupBy { it.pattern }.forEach { (p, list) ->
+                    stickyHeader(key = "h_$p") { SectionHeader(p, list.size) }
+                    items(list, key = { it.id }) { ex -> ExerciseRow(ex) { onOpen(ex.id) } }
+                }
             }
         }
     }
@@ -111,21 +137,43 @@ private fun ChipRow(content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun ExerciseRow(ex: Exercise, onClick: () -> Unit) {
+private fun SectionHeader(pattern: String, count: Int) {
     Row(
-        Modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 16.dp, vertical = 8.dp),
+        Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background)
+            .padding(start = 16.dp, end = 16.dp, top = 14.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        AssetImage(ex.images[0], null, Modifier.size(64.dp).clip(RoundedCornerShape(8.dp)))
-        Spacer(Modifier.width(12.dp))
-        Column(Modifier.weight(1f)) {
-            Text(ex.namePl, style = MaterialTheme.typography.titleSmall)
-            Text(ex.nameEn, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Text(
-                Labels.pattern(ex.pattern) + (if (ex.role == "accessory") " · akcesoryjne" else "") +
-                    " · " + ex.equipment.joinToString(", ") { Labels.equipmentGroup(it) },
-                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary,
-            )
+        Box(Modifier.size(width = 4.dp, height = 18.dp).clip(RoundedCornerShape(2.dp)).background(PatternColors.of(pattern)))
+        Spacer(Modifier.width(10.dp))
+        Text(Labels.pattern(pattern), style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
+        Text("$count", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
+}
+
+@Composable
+private fun ExerciseRow(ex: Exercise, onClick: () -> Unit) {
+    Card(
+        onClick = onClick,
+        shape = MaterialTheme.shapes.medium,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLowest),
+        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 5.dp),
+    ) {
+        Row(Modifier.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
+            AssetImage(ex.images[0], null, Modifier.size(76.dp).clip(RoundedCornerShape(14.dp)))
+            Spacer(Modifier.width(14.dp))
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                Text(ex.namePl, style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                Text(ex.nameEn, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1)
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    PatternPill(ex.pattern, label = if (ex.role == "main") "główne" else "akcesoryjne")
+                    Text(
+                        ex.equipment.joinToString(" + ") { Labels.equipmentGroup(it) },
+                        style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1, overflow = TextOverflow.Ellipsis,
+                    )
+                }
+            }
         }
     }
 }

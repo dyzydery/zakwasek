@@ -48,17 +48,3 @@ fun AssetImage(path: String, contentDescription: String?, modifier: Modifier = M
     }
 }
 
-/** Dwie klatki (start/koniec) przełączane co ~1 s. */
-@Composable
-fun ExerciseAnimation(ex: Exercise, modifier: Modifier = Modifier, intervalMs: Long = 1000) {
-    var frame by remember(ex.id) { mutableIntStateOf(0) }
-    LaunchedEffect(ex.id) {
-        while (true) { delay(intervalMs); frame = (frame + 1) % ex.images.size }
-    }
-    // Obie klatki zostają w drzewie (przełączamy alpha), żeby nie migało przy dekodowaniu.
-    Box(modifier) {
-        ex.images.forEachIndexed { i, p ->
-            AssetImage(p, if (i == frame) ex.namePl else null, Modifier.matchParentSize().alpha(if (i == frame) 1f else 0f))
-        }
-    }
-}

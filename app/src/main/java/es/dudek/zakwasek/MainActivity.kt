@@ -22,7 +22,7 @@ class MainActivity : ComponentActivity() {
                 val nav = rememberNavController()
                 NavHost(nav, startDestination = "home") {
                     composable("home") {
-                        HomeScreen(app.exercises.all.size, app.profiles.loadError) { nav.navigate("exercises") }
+                        HomeScreen(app.exercises, app.profiles) { nav.navigate("exercises") }
                     }
                     composable("exercises") {
                         ExerciseBrowserScreen(app.exercises, app.profiles,

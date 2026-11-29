@@ -1,3 +1,5 @@
 <resources>
-    <color name="ic_launcher_background">#C2571A</color>
+    <color name="brand_orange">#E2622A</color>
+    <color name="cream">#FBF6EF</color>
+    <color name="night">#15110E</color>
 </resources>
