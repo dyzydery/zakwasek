@@ -10,6 +10,9 @@ import androidx.navigation.compose.rememberNavController
 import es.dudek.zakwasek.ui.ExerciseBrowserScreen
 import es.dudek.zakwasek.ui.ExerciseDetailScreen
 import es.dudek.zakwasek.ui.HomeScreen
+import es.dudek.zakwasek.ui.StartWorkoutScreen
+import es.dudek.zakwasek.ui.SummaryScreen
+import es.dudek.zakwasek.ui.WorkoutScreen
 import es.dudek.zakwasek.ui.ZakwasekTheme
 
 class MainActivity : ComponentActivity() {
@@ -22,7 +25,26 @@ class MainActivity : ComponentActivity() {
                 val nav = rememberNavController()
                 NavHost(nav, startDestination = "home") {
                     composable("home") {
-                        HomeScreen(app.exercises, app.profiles) { nav.navigate("exercises") }
+                        HomeScreen(
+                            app.exercises, app.profiles, app.workouts,
+                            onStart = { nav.navigate("start") },
+                            onResume = { nav.navigate("workout/$it") },
+                            onExercises = { nav.navigate("exercises") },
+                        )
+                    }
+                    composable("start") {
+                        StartWorkoutScreen(app, onStarted = { id ->
+                            nav.navigate("workout/$id") { popUpTo("home") }
+                        }, onBack = { nav.popBackStack() })
+                    }
+                    composable("workout/{id}") { e ->
+                        val id = e.arguments?.getString("id").orEmpty()
+                        WorkoutScreen(app, id,
+                            onFinished = { nav.navigate("summary/$it") { popUpTo("home") } },
+                            onExit = { nav.popBackStack("home", inclusive = false) })
+                    }
+                    composable("summary/{id}") { e ->
+                        SummaryScreen(app, e.arguments?.getString("id").orEmpty()) { nav.popBackStack("home", inclusive = false) }
                     }
                     composable("exercises") {
                         ExerciseBrowserScreen(app.exercises, app.profiles,

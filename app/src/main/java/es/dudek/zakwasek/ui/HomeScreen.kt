@@ -41,6 +41,19 @@ import androidx.compose.ui.unit.dp
 import es.dudek.zakwasek.R
 import es.dudek.zakwasek.data.ExerciseRepository
 import es.dudek.zakwasek.data.ProfileRepository
+import es.dudek.zakwasek.data.WorkoutRepository
+import es.dudek.zakwasek.data.db.SessionEntity
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.TextButton
+import androidx.compose.foundation.layout.width
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import kotlinx.coroutines.launch
 import es.dudek.zakwasek.model.Locations
 import java.time.LocalDate
 import java.time.LocalTime
@@ -48,7 +61,22 @@ import java.time.format.DateTimeFormatter
 import java.util.Locale
 
 @Composable
-fun HomeScreen(exercises: ExerciseRepository, profiles: ProfileRepository, onExercises: () -> Unit) {
+fun HomeScreen(
+    exercises: ExerciseRepository,
+    profiles: ProfileRepository,
+    workouts: WorkoutRepository,
+    onStart: () -> Unit,
+    onResume: (String) -> Unit,
+    onExercises: () -> Unit,
+) {
+    val unfinished by workouts.dao.unfinishedFlow().collectAsState(null)
+    val last by workouts.dao.lastFinishedFlow().collectAsState(null)
+    val weekStart = remember {
+        LocalDate.now().with(java.time.DayOfWeek.MONDAY).atStartOfDay(java.time.ZoneId.systemDefault()).toInstant().toEpochMilli()
+    }
+    val thisWeek by workouts.dao.finishedSinceFlow(weekStart).collectAsState(0)
+    var confirmDiscard by remember { mutableStateOf<String?>(null) }
+    val scope = rememberCoroutineScope()
     Column(
         Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background).verticalScroll(rememberScrollState()),
     ) {
@@ -58,7 +86,16 @@ fun HomeScreen(exercises: ExerciseRepository, profiles: ProfileRepository, onExe
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             profiles.loadError?.let { ErrorCard(it) }
-            StartCard()
+            val u = unfinished
+            if (u != null) ResumeCard(u, { onResume(u.id) }, { confirmDiscard = u.id }) else StartCard(onStart)
+            Text(
+                buildString {
+                    append(if (thisWeek == 0) "W tym tygodniu jeszcze nic — dziś dobry dzień." else "W tym tygodniu: $thisWeek ${plTrening(thisWeek)}.")
+                    last?.let { append(" Ostatnio: ${ago(it.startedAt)}.") }
+                },
+                style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(horizontal = 4.dp),
+            )
             BrowseCard(exercises.all.size, onExercises)
             Spacer(Modifier.height(6.dp))
             Text("Twoje miejsca", style = MaterialTheme.typography.titleLarge)
@@ -79,6 +116,16 @@ fun HomeScreen(exercises: ExerciseRepository, profiles: ProfileRepository, onExe
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
+    }
+    confirmDiscard?.let { id ->
+        AlertDialog(
+            onDismissRequest = { confirmDiscard = null },
+            title = { Text("Porzucić trening?") },
+            text = { Text("Zapisane serie z tego treningu zostaną usunięte.") },
+            confirmButton = { TextButton(onClick = { confirmDiscard = null; scope.launch { workouts.discard(id) } }) {
+                Text("Usuń", color = MaterialTheme.colorScheme.error) } },
+            dismissButton = { TextButton(onClick = { confirmDiscard = null }) { Text("Anuluj") } },
+        )
     }
 }
 
@@ -109,8 +156,9 @@ private fun Hero() {
 }
 
 @Composable
-private fun StartCard() {
+private fun StartCard(onClick: () -> Unit) {
     Card(
+        onClick = onClick,
         shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLowest),
         elevation = CardDefaults.cardElevation(defaultElevation = 6.dp),
@@ -118,15 +166,54 @@ private fun StartCard() {
     ) {
         Row(Modifier.padding(20.dp), verticalAlignment = Alignment.CenterVertically) {
             Box(
-                Modifier.size(56.dp).clip(CircleShape).background(MaterialTheme.colorScheme.primary.copy(alpha = 0.35f)),
+                Modifier.size(56.dp).clip(CircleShape).background(Brush.linearGradient(listOf(Brand.OrangeDeep, Brand.Orange))),
                 contentAlignment = Alignment.Center,
             ) { Icon(Icons.Default.PlayArrow, null, tint = Color.White, modifier = Modifier.size(32.dp)) }
             Column(Modifier.padding(start = 16.dp).weight(1f)) {
                 Text("Zacznij trening", style = MaterialTheme.typography.titleLarge)
-                Text("Wybór miejsca i czasu — już w etapie 3", style = MaterialTheme.typography.bodyMedium,
+                Text("Wybierz miejsce i czas", style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
+    }
+}
+
+@Composable
+private fun ResumeCard(s: SessionEntity, onResume: () -> Unit, onDiscard: () -> Unit) {
+    Card(
+        onClick = onResume,
+        shape = MaterialTheme.shapes.large,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
+        elevation = CardDefaults.cardElevation(defaultElevation = 6.dp),
+        modifier = Modifier.fillMaxWidth(),
+    ) {
+        Column(Modifier.padding(20.dp)) {
+            Text("Trening w toku", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+            Text("${Labels.locations[s.location]} · zaczęty ${ago(s.startedAt)}", style = MaterialTheme.typography.titleLarge,
+                color = MaterialTheme.colorScheme.onPrimaryContainer)
+            Spacer(Modifier.height(12.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Button(onClick = onResume) { Icon(Icons.Default.PlayArrow, null); Spacer(Modifier.width(4.dp)); Text("Wznów") }
+                TextButton(onClick = onDiscard) { Text("Porzuć") }
+            }
+        }
+    }
+}
+
+private fun plTrening(n: Int) = when {
+    n == 1 -> "trening"
+    n % 10 in 2..4 && n % 100 !in 12..14 -> "treningi"
+    else -> "treningów"
+}
+
+private fun ago(t: Long): String {
+    val min = (System.currentTimeMillis() - t) / 60000
+    return when {
+        min < 2 -> "przed chwilą"
+        min < 60 -> "$min min temu"
+        min < 24 * 60 -> "${min / 60} h temu"
+        min < 48 * 60 -> "wczoraj"
+        else -> "${min / (24 * 60)} dni temu"
     }
 }
 
